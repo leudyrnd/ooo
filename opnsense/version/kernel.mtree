@@ -1,0 +1,1996 @@
+#	   user: root
+#	machine: sensey
+#	   tree: /usr/obj/usr/tools/config/25.7/amd64/work
+#	   date: Mon Jul 21 13:13:31 2025
+
+# .
+/set type=file uid=0 gid=0 mode=0755
+.               type=dir
+
+# ./boot
+boot            type=dir
+
+# ./boot/kernel
+/set type=file uid=0 gid=0 mode=0444
+kernel          type=dir mode=0755
+    aac.ko      size=90840 \
+                sha256digest=838b1264ec0cbcf1450e188b61fa8e841e8e3f2fcee36342418f164a9895d37d
+    aacraid.ko  size=88168 \
+                sha256digest=b0627b81da038f29fc6a7c91432a3cd82f9bf01cde62f62acd20265d1443e1fd
+    accf_data.ko \
+                size=11536 \
+                sha256digest=362e3dc9b92fa577c3547789721a4c76672acf590315d6f74720987dec83c122
+    accf_dns.ko size=11608 \
+                sha256digest=7812bc4e6db1b24b642dc36a3afcdd6dfb9cc6bda8fba4a4c407a73a84e68143
+    accf_http.ko \
+                size=13320 \
+                sha256digest=d8b29150bb25d2e9f7f10d05cdeb18ff1ded57fe6e63cf79ecf6f740a2a808ca
+    acl_nfs4.ko size=17896 \
+                sha256digest=bcb489f1803300dd922b2cc1deda7f9ca8bc0f7e809d5997ac60275b2fdbaeef
+    acl_posix1e.ko \
+                size=14144 \
+                sha256digest=8222c993f4dd228d8ce2f1830783eac994c134849824c03bfe931502157e4aff
+    acpi_asus.ko \
+                size=37824 \
+                sha256digest=a2fb0fa62294ee35c2915db96a00a54d26bb1a4194ae1b69a73288973394fd33
+    acpi_asus_wmi.ko \
+                size=27056 \
+                sha256digest=8ff88ffd3a942cd590e736560ce34b0fbf490a4f9738e8efd74df2b98f9b6ed9
+    acpi_dock.ko \
+                size=20984 \
+                sha256digest=52e79e3424049b9e72231c619f4b6c300c7210769fdc95f4e5641e02766ba245
+    acpi_fujitsu.ko \
+                size=19944 \
+                sha256digest=a27e3e07fdc33ccfe3a067bab65181832d6501d32113e2a77425e21b0a1b0b65
+    acpi_ged.ko size=16896 \
+                sha256digest=a51195d827157721bf748f8eca375cbc9a7fc7fc930861b5fcf9ab4250798266
+    acpi_hp.ko  size=27528 \
+                sha256digest=11909265c2872291601623d53ceab3615733821e9101d9dd96264100a54908cf
+    acpi_ibm.ko size=36944 \
+                sha256digest=00cf33264ee5cff7c6befd0ded06ac80e4ac9870a96eb831bbe8ce6753b72a20
+    acpi_panasonic.ko \
+                size=19784 \
+                sha256digest=b77e3382cc032e0da2582ebad38db010dd33dc21f2782a222e49c000e89e92c8
+    acpi_sony.ko \
+                size=14920 \
+                sha256digest=8816c12889793658dbf7371f518436856253aab9855c33db8e94b93985de7f33
+    acpi_toshiba.ko \
+                size=20664 \
+                sha256digest=2eaf9e4b92dd9308d7ffebddd4cb61c18a41ea1789212fbd75b0b408ef4fbd41
+    acpi_video.ko \
+                size=39584 \
+                sha256digest=6326b71ef1d2bff816f592198c71ce8ea162eb99e27252db2ccaa3fa2d2b94c4
+    acpi_wmi.ko size=29536 \
+                sha256digest=e62e0c5109d63f354496c28b6394192bef0775b68513b02a43ec0da5c18995c7
+    ads111x.ko  size=18704 \
+                sha256digest=10e4fa1d5c730d3a7dc98c07dce4a7a898e5a33a245d45246bef28544f0fe93d
+    aesni.ko    size=55752 \
+                sha256digest=d06c027f621a32b036ccf315636f39f07db090277b35e1aad83970be3e53d384
+    agp.ko      size=111864 \
+                sha256digest=9a2c51eb3ef1714a35061368d93769ddf553bffcfad8092b9781eb5a3803e06e
+    ahc.ko      size=154656 \
+                sha256digest=40022cb639c3a379710fee918cb422b64b8c4f82b271ac3a08d7784cfa27c74c
+    ahc_isa.ko  size=15360 \
+                sha256digest=d32436400e9e70dd9c5974448e4f85731af42f63f8d9ebc37073a3389a8a4ab2
+    ahc_pci.ko  size=49232 \
+                sha256digest=4f823a7b6bd998ed171e633481c6af1c14443344ccefe3a6d796d2e4c5e71d5b
+    ahci.ko     size=100968 \
+                sha256digest=809deddcdff7ba62d49dab9c116a4ac1cee7d24480f501c1f8747b5a2383e53c
+    ahd.ko      size=229448 \
+                sha256digest=d2c1d8ab99b3a69366805240960e49405164b0dc7392d712204fda5f5282151c
+    aibs.ko     size=18248 \
+                sha256digest=98b641fcd6ef38fbdd106827d0a3612fcb5922e07d46f417549b2a8f2a093ea7
+    alias_dummy.ko \
+                size=12360 \
+                sha256digest=a42ee6bf3e59073d306815cc4600191573665e82d22cb059099783b23a4611cb
+    alias_ftp.ko \
+                size=15504 \
+                sha256digest=85d68ff4b482cf3e75d646d617a0275588f5067e07c268bf27de4f01816aee4f
+    alias_irc.ko \
+                size=13656 \
+                sha256digest=af56476a44a98870bf095a66f552ce3b1c7e7ea07ece3b2d23f2beea7e06e20d
+    alias_nbt.ko \
+                size=13688 \
+                sha256digest=5ebfc6bdb38eb49474a7177bf60f5e79a7ce6dede5876d2f8bc712806edd027e
+    alias_pptp.ko \
+                size=13928 \
+                sha256digest=711dcae9cfa9066a00d79f4f412d87d92cfa3f08b0fc51d349e5b623dcaeda86
+    alias_skinny.ko \
+                size=12608 \
+                sha256digest=465edaa30d81d0dcd712f63a566853fcbdee06aff8912a7677b423e55fb0ef43
+    alias_smedia.ko \
+                size=14864 \
+                sha256digest=b92269350b3c9e4f7535b78eb9719a089ee37f63b7ee3c582189e91027653539
+    alpm.ko     size=24000 \
+                sha256digest=aba5651513570190c0e8567a2c579e73b1f12819ea06dccb4f6a647816564a93
+    alq.ko      size=26288 \
+                sha256digest=e11f30d7228c0c8db5c4c6d9ab3cfcb61071ef1fe5cbc23e901f1df4972ec4cb
+    amd_ecc_inject.ko \
+                size=16368 \
+                sha256digest=0be47d83c79a746fe72927481cb4a6c7dc0887f25b43a9e5665160af43c1d29e
+    amdgpio.ko  size=21376 \
+                sha256digest=71165b496b9605c1651c981bccde10e35ffef0a00f439cd044841a56440fe9d6
+    amdpm.ko    size=23768 \
+                sha256digest=ce46fbee8d2a8ff60f91b0be611c78cd9fdc2a70e109a78c66fbe08694c04fbf
+    amdsbwd.ko  size=20440 \
+                sha256digest=1babe8365f0fadd75b3a57537992bcbf173708053244a38e44a26f0208190e40
+    amdsmb.ko   size=18864 \
+                sha256digest=449236924a539b9cb0f8c51af486bf0556dc3fb499c192b6f547efff0882c850
+    amdsmn.ko   size=15368 \
+                sha256digest=470c318978943232149fe516598ed40b541299ae48d097c3a6f03aae285c9e33
+    amdtemp.ko  size=31568 \
+                sha256digest=e3030bbf767e233de038f889a53d71ca11c40c6148b4c919f96cd3cce22b2daa
+    aout.ko     size=15112 \
+                sha256digest=001e88bf83c73d5674ffa8ee88af77e1c3629cfc9060ab5867381755ee65874d
+    apuled.ko   size=19192 \
+                sha256digest=d542b62f097c2a0a01e4ca2372f2a4c7ade19e6c8a3f10df46644060a8513803
+    arcmsr.ko   size=79752 \
+                sha256digest=6327dc0ca838a7ae388313301746c70fb2b4cf2b253e0d92e9d7195ca8f15ebb
+    asmc.ko     size=193320 \
+                sha256digest=0f9c4a074a7b42f12f5ddef5f74441d0a2e04547560a96a4a8c12358a48c3bd4
+    at45d.ko    size=17152 \
+                sha256digest=e01b206aa9e41f5abbe69878fdcaf725771898b82bc2d91264b9c796e0cfe174
+    ata.ko      size=72752 \
+                sha256digest=179888a7e47b15767ac47c5149c4ee5c319ce451640bde3d0af62e307fc20dc9
+    ataacard.ko size=17696 \
+                sha256digest=d9e275a63fc6084bd28cb0c62c4caf643732e4ed2b2ac38b4b224ad6ecd1bc03
+    ataacerlabs.ko \
+                size=20576 \
+                sha256digest=13748c7b41d0f3fbda2a44a81d67a7d0210c1aad11fbbcb855da02dd0a6b6d46
+    ataamd.ko   size=17384 \
+                sha256digest=57758a35775bc074d973ca982614fe2d2a396ca826086faa574d14c1f07162a1
+    ataati.ko   size=19984 \
+                sha256digest=4f10c4df9cb5b3a01832b77ad52276f4f066ebfa7962194c60db207969f75625
+    atacenatek.ko \
+                size=15600 \
+                sha256digest=c6443b5a358e086be87f79cfa00efee6515ee403915441e6908172a9b7ed5248
+    atacypress.ko \
+                size=16232 \
+                sha256digest=222df8549b17902439b2093a4a38f0c541a42638b3bb3eafdb31af04984b45d3
+    atacyrix.ko size=16304 \
+                sha256digest=c10864bb4bf898149449df33eb5e98b39d2e598b5b0cb1f8bb726aaa6cbf2d73
+    atahighpoint.ko \
+                size=19544 \
+                sha256digest=3eacb836e3862ff202bf92fe930b37f5c703d2e7d8eae6068fb27b84455f80fe
+    ataintel.ko size=35360 \
+                sha256digest=a48250dcf763300f6c16508b0fe5348105029b02adf6d81de12fecdae02e363b
+    ataisa.ko   size=14728 \
+                sha256digest=66ec90c1983b898912247a4b9b4830bf3bd925f4760ca11290fd8a9be79bbedf
+    ataite.ko   size=19824 \
+                sha256digest=1cd8650d0ff07e1be2fa43f5271f89dc89ff04bf0cd6a7831532a707cea7a613
+    atajmicron.ko \
+                size=17392 \
+                sha256digest=171c3b32deb91a50388ceb2e379fb7a2a7e9eaac62576550b47dd36ec4984334
+    atamarvell.ko \
+                size=17048 \
+                sha256digest=a3582b4ca1a73895bb65a28956eb5408d5146c9be785cfa52294c4764712ff07
+    atamicron.ko \
+                size=15704 \
+                sha256digest=ef47e1b061cbaad4ceb2e4faf429465b370910f1da6115db58e30d687bc073d7
+    atanational.ko \
+                size=16840 \
+                sha256digest=eb7b04b87698b0c77121c4d3b6be52fc5116a3ef4e0480da641d164b9d4fce1d
+    atanetcell.ko \
+                size=15984 \
+                sha256digest=24cd7655cf193bf3044416e92f46b8547117eb94bd900694f8a3955931d463c9
+    atanvidia.ko \
+                size=20664 \
+                sha256digest=37ab969cd57c4868b17f8a0cfc8538d30e2b9e10143d16c9a8bb1be0bf8fac5d
+    atapci.ko   size=45864 \
+                sha256digest=8df9d7f0a78746082381254e8b1c5102bf2594a7f5884b34a6a66b524d126dc2
+    atapromise.ko \
+                size=34912 \
+                sha256digest=df03929d002cca51244d813337890e370afab69dcd73ba1039a5954eb9bb71fe
+    ataserverworks.ko \
+                size=24672 \
+                sha256digest=78fbdbe2bc6228d60b54c1e7add0bf385a1ae179f040ca224a1ec92ac5f542b2
+    atasiliconimage.ko \
+                size=25960 \
+                sha256digest=66cf464dd1a13132d6bafae466e313bc341f153f3c3f985c8cfd44d9fdd9516d
+    atasis.ko   size=21584 \
+                sha256digest=310e92280ffa5bb4f823d04dee28f23ec488ce4bf3b5d34b2ee2eb8e52bde181
+    atavia.ko   size=28024 \
+                sha256digest=a77ba1e2807a96a274a4bb5eb6fbc2fffcbf82ec78164143b751fdd4829a462e
+    ath_dfs.ko  size=13096 \
+                sha256digest=26285ef20a918b5214f33fb8918102965fd6c7740173111951b293f65dfcf2c0
+    ath_hal.ko  size=96424 \
+                sha256digest=5d3606a8235e965121bb2ea5ecb9abed23014c58ddd16b0351757861db909f68
+    ath_hal_ar5210.ko \
+                size=55080 \
+                sha256digest=8b706f58ed43748a22d407465bc4193f3c13094cb1d3570ca8d84588b485fa04
+    ath_hal_ar5211.ko \
+                size=75176 \
+                sha256digest=aac5af39dcdf8b34730b62b1e56aeffb233a59b7fd5227c4e8fb3e103997c050
+    ath_hal_ar5212.ko \
+                size=182000 \
+                sha256digest=33acb87a08ebbd87890850600e9f32dde6c434202e15c0ff1d4ecb0ab8f9ac3e
+    ath_hal_ar5416.ko \
+                size=255688 \
+                sha256digest=13939c01ab30b7080a09596e2088d65f17104dd9dc0cae662875c6573c1256d0
+    ath_hal_ar9300.ko \
+                size=453496 \
+                sha256digest=661bba2e7786ca1f431e03fe5fada67cfda22c8a41c689abd4f937cc200c0175
+    ath_main.ko size=282904 \
+                sha256digest=6ba9f6e4ac30b580f5ec761e2334cacf9dd655954ba992250525b21db97293ba
+    ath_rate.ko size=27128 \
+                sha256digest=2b7c7907aa6ed321776490409da030d45b631a7bb642957caee15b6590bd5151
+    atopcase.ko size=42016 \
+                sha256digest=3fefb2189a142ced9b971c220edda5eb71e311a67c64a41df447ba270d95b366
+    atp.ko      size=36032 \
+                sha256digest=95c89b8bef68c028e85b71320a3a38b0328431796bffee5cb7360fa27a638401
+    autofs.ko   size=50520 \
+                sha256digest=e7a5c7165f250b4d450fabcfa193a3d905cbf110fd5009d6f2a2b76c698710b8
+    backlight.ko \
+                size=15032 \
+                sha256digest=5953676eb1e7f11e734eeb0bd6866860878aafedc7ec6af76e1f6d9665e0e444
+    bcm5974.ko  size=19040 \
+                sha256digest=00ba96b692cda4cc1df1242993b4a553360bd7231005164018fd26e607753278
+    bcma.ko     size=45352 \
+                sha256digest=e4a4db1ad4c86d0cfc8d78ebb7d8d2e3efcb76f22cb2ad8a97a5714cd7a717bb
+    bcma_bhndb.ko \
+                size=15400 \
+                sha256digest=57f045b9705b1fc9cced2296241e024186f9e5ed86a4c92d546df780321b89ff
+    beastie_saver.ko \
+                size=22824 \
+                sha256digest=100ea4290dc150ff381ab964ff7cb06e2bdf87402d8f7fe5dd0e11312086c50a
+    bhnd.ko     size=485304 \
+                sha256digest=ee4f2c0d0378103798da0e3ea81354a9d0312958242faf561e9f53492fc626f5
+    bhnd_pci.ko size=27352 \
+                sha256digest=abb116e7b1417d932324687e831b6e6dc3ede7c7705d6d9ed5ebed3de77537ab
+    bhnd_pci_hostb.ko \
+                size=22048 \
+                sha256digest=d3c99363df75633b51b3ccd0a5c45cbc360c881b0eedf9b1ef73c8ab757ed781
+    bhnd_pcib.ko \
+                size=17288 \
+                sha256digest=5700a6491d1330f901f50c9a860abc53b55ae143af7f032f7ba2f25ec3b7c5a9
+    bhndb.ko    size=97640 \
+                sha256digest=dcc730d09857a33da3c065a39a6561dedbcb0a3497462c7a39615ef4d41e474b
+    bhndb_pci.ko \
+                size=45408 \
+                sha256digest=89849d59f2d46cb98467767fefbb40ad4649ecd7d44a920389dc9d5a1fbd6c16
+    blake2.ko   size=129640 \
+                sha256digest=4746c26ebe4515e87f1f6217a4e1018289fe302b35c50eee0f3e31d18ddd7bcc
+    blank_saver.ko \
+                size=12120 \
+                sha256digest=fd89859d096830f06b20ef76b8b85b190cf195efdedffe62778c23d4962982d4
+    bnxt_re.ko  size=262952 \
+                sha256digest=eb66832b3dc0bb2ec57bb7ba9070ecdc81455b455e78f235f0d9fd8ccc1bb022
+    bridgestp.ko \
+                size=36624 \
+                sha256digest=a7e22840c421f28a405540686eb03bf3c3a850d63fd82b5db8c094def58246cb
+    bytgpio.ko  size=18352 \
+                sha256digest=b20c3bb5eebd929a009853d8d7fa0bd971f42bccbd0345361981d5d9328ff424
+    cam.ko      size=1019696 \
+                sha256digest=c5ea92026b616d1fa4cdfcfcbd7b78faf36d3469664d927afb47056bb0c43435
+    cardbus.ko  size=31696 \
+                sha256digest=917401c4ab85079fb687e482ce23776116e8c0eb681b8ba6a99a3576252e478b
+    carp.ko     size=66200 \
+                sha256digest=dbadf378e3e647ed4919bb081ab0b54e8443390bbb80253fc966e88b7961570b
+    cbb.ko      size=66480 \
+                sha256digest=fbec0af4e3e76ae8343a1187d660ba2e688006cbaa56c7509660209ddbef0541
+    cc_cdg.ko   size=20904 \
+                sha256digest=f9422018587704ba5523989ad7a57b7254828bdc583396640f2d07d6ac3909e7
+    cc_chd.ko   size=17464 \
+                sha256digest=0ccb136b52253ad3f8878e4830eb255f1f4414053dafb8c057bfaa9590abcc01
+    cc_cubic.ko size=14400 \
+                sha256digest=f78294aa60523d189ee5c18dcc6dd916bf1317b110b7f62f9d3497fc60111f84
+    cc_dctcp.ko size=16256 \
+                sha256digest=84011acfd1bd02c3bfcd051dcbe31338c0785dd3d44318296d28d199a0ae23a9
+    cc_hd.ko    size=15760 \
+                sha256digest=9cf37530dc674f87bd7e8ed29d88b561c1218a4346d6987708b93e664bb9e74a
+    cc_htcp.ko  size=15360 \
+                sha256digest=1b5cef5b630d4b14baa33d890bc1901120674c6201756f71a2dcec242705e16f
+    cc_newreno.ko \
+                size=15696 \
+                sha256digest=791ad1151b00e61852115e33aa200fbfa1f82e512e7c608c080f255e33fc38c8
+    cc_vegas.ko size=15536 \
+                sha256digest=e8a22b16f4563ff5eb36d0f0aed63d6c01597bc497e59ef545c0f98c77f2403d
+    ccp.ko      size=75480 \
+                sha256digest=0671321b124d1116cfe66f019c84da729e72f426dac1836a89c4b1fbac3beb57
+    ccr.ko      size=45432 \
+                sha256digest=b31f09476fdfcf7e1e5de761776893d3a70fa4ae2dd8caf10bad261a6f9d6b1d
+    cd9660.ko   size=56872 \
+                sha256digest=7a26b0a4b0af15ea294a822a27d132e8289778df983da259a958336259c1674d
+    cd9660_iconv.ko \
+                size=12776 \
+                sha256digest=4303b2ba40e9e516f19016d391f8c1aedaa5e6c867fa7e237d1517f958562a49
+    cfiscsi.ko  size=60520 \
+                sha256digest=c5c6b82cd0f1d24fa12f8a21fafb62a68cd128a6c25d9cb18929055daf7842bb
+    cfumass.ko  size=31856 \
+                sha256digest=dc2c75c6d9bd5c9daf7a5e57aa085be0139fab413c6d4912d0a5e982b1fce1c8
+    chromebook_platform.ko \
+                size=13128 \
+                sha256digest=8603d73973fe4b03be3a31643974f19def31ffa00b4a226df8ba3fe6e92ef113
+    chvgpio.ko  size=24808 \
+                sha256digest=79b61248798ff6b7a4bdf83d9b8dca7a6f6e926b7326fdafb1d91793cd3af0b0
+    ciss.ko     size=72032 \
+                sha256digest=47e63d0854596bcdb93be58a9e3641274e3cd29b5022e0ea3f56bda98899432e
+    coretemp.ko size=15336 \
+                sha256digest=b9c54f9bb8e374b96da315a8d24b0a1b5cf8fc02e33de9247d31a28473996fdc
+    cp2112.ko   size=37240 \
+                sha256digest=a4bf52ec68d7dfa234fd9d86b29e19189d9ee5d7b991e80de28d78b81a1039fb
+    cpuctl.ko   size=18848 \
+                sha256digest=395567bf94e3a2aeaa5a1657096119bfc55cbf7775776dfc940f72435b2551c5
+    cpufreq.ko  size=79824 \
+                sha256digest=d4b48f223a7c27162e6d73759784eaf5f873c306f49906e29b67eee48172be01
+    crypto.ko   size=390568 \
+                sha256digest=c1c1965d7e5b9fa4cf3f34b3b67bdc88da4ade522e0e76114fec5df041ce01c5
+    cryptodev.ko \
+                size=32624 \
+                sha256digest=cddc5ffb4d66577c613589a0a5cbc73b69cb5f9d5c23f64f561b187741b8f005
+    ctl.ko      size=458968 \
+                sha256digest=d2dc60b68b26d2229a0e8f329208935aaf2de467fe8cfb3f2ee3a308c1adfc99
+    cuse.ko     size=46584 \
+                sha256digest=f6dab92a82ab95eff525b58df6143a6d8617efb2808b1517c815b9450c7d12d8
+    cxgb_t3fw.ko \
+                size=61688 \
+                sha256digest=07c82c537a3edb13b7fc00b1b112828505639b3f4f163cf14330fded0f5d58f1
+    cxgbei.ko   size=57576 \
+                sha256digest=cdff8490da92a468e90af594a6a4245c3c5c4dade02c2770b4150840fbb5e95b
+    cyapa.ko    size=43960 \
+                sha256digest=eb46eb4205321983225a4c28ae8b671183c377a6a68c7ce61bfdbbdb28b2c987
+    daemon_saver.ko \
+                size=20376 \
+                sha256digest=55703c1fcb360f59518df1d921c4d211420a1f4f3bd47375c85145e54b890c4e
+    dcons.ko    size=19232 \
+                sha256digest=2e5901cfde03da2943a9d6a714e78f7b8d5e2629c13220473f9f15616b0ec347
+    dcons_crom.ko \
+                size=16280 \
+                sha256digest=336ad9846803bb84d754101befed6e89a9abaffb59e5973ebd0aee3f808d1911
+    dpdk_lpm4.ko \
+                size=20680 \
+                sha256digest=07da4fc7e69430f28aed07a5a1b23372928a4fb8cbc863ee9438e29e21430817
+    dpdk_lpm6.ko \
+                size=20976 \
+                sha256digest=4ad24d9c7a5d37ea8f0ca212e29582050c592a3ca0b8e3601618f87f57d43008
+    dpms.ko     size=13696 \
+                sha256digest=6b36371c8b84c45bd628a91a9bdf0f92b910f1ebd4f83a04d4c1745cae5f76e4
+    dragon_saver.ko \
+                size=15304 \
+                sha256digest=189ff12a096db76645754163825672b0d6a47a546a206747c3c99b74cdb7c2d0
+    ds1307.ko   size=16072 \
+                sha256digest=6f1c7986153c38b247384e2533c21ad53cf62c6741b7e83d34df5632986f3d1b
+    ds13rtc.ko  size=17112 \
+                sha256digest=f140e88166a3cf991e32d69ef4f5d8c14d8b39813add0916682f9355087f1d53
+    ds1672.ko   size=13512 \
+                sha256digest=b0316e44c443a6349873d302ba95a925221b1a5789781bd43f5d09dbcf6a64d5
+    ds3231.ko   size=17680 \
+                sha256digest=060fec3e67d0d35eb79cb1ebe5ad27d8cfa7e4ef39ce91e70204fd84e43b9cb9
+    dtaudit.ko  size=16320 \
+                sha256digest=1344437663d384536b537630bdde88e3312535423a144008ac9fd11ab359a13b
+    dtmalloc.ko size=15096 \
+                sha256digest=cf9f33ae00254d72479c2f2037ab664ed82ef05de7b12d7f61ad1cb3d354eb77
+    dtnfscl.ko  size=26768 \
+                sha256digest=ca0f925940d7a2627c296e3ee812af23ef8a5ffbea9748a2ea70dcda0ace8a62
+    dtrace.ko   size=379432 \
+                sha256digest=6e62e082fc6bc0835680d93288fa0d2f5c12a62ebe65eb45e135f2a50a91300d
+    dtrace_test.ko \
+                size=16768 \
+                sha256digest=65bea55f348fa8ae1197f5b52670c8c8a9ee0458697db2a6ccb9309de4b7040e
+    dtraceall.ko \
+                size=14992 \
+                sha256digest=595c65b82f8528944bf1e31c7d7c9c46e42b8cf8d192186c88c99b30ad0f7a8f
+    dummynet.ko size=158656 \
+                sha256digest=d6b88e398b73c488bd95b73ff9c5067081f284b0f87006add543492d23bcc2c7
+    efirt.ko    size=41216 \
+                sha256digest=848e4b35c2a85806a53213b35b6b05fe16211e2bd7ddb32d356083ccf4271f43
+    ehci.ko     size=82568 \
+                sha256digest=4a55f34eef5af259afc2d20cd76979deeda4241308759456fda1cc999785d84e
+    evdev.ko    size=53640 \
+                sha256digest=d75a8f6ae733868660c6ceb76b391e7157777ab7a207622bc06c47d601f20b5a
+    exca.ko     size=20864 \
+                sha256digest=69c6d0fbc6e7d8877ba5be3f01b26135565216720990e2d59754108834b0de1a
+    ext2fs.ko   size=189824 \
+                sha256digest=c49a0d6f14b61931db0b9190a71f7cf166d4867ef731b8df512a96e16565c669
+    fade_saver.ko \
+                size=12720 \
+                sha256digest=eb975e57bc177761c12da1cf75694525e14ffdaf599a2fcd4dd0331e62cbff8d
+    fasttrap.ko size=394104 \
+                sha256digest=1224aa0ad4b01631dff91e20783079253951131bb97d1f73aead3338bbfd1eca
+    fbt.ko      size=25568 \
+                sha256digest=d630774ff08a6e747cb2058c45ebf6136257a36858dbd7a9af77ac2739fafd88
+    fdc.ko      size=57592 \
+                sha256digest=6ca4a8ae0f5dada098e787a364bdda9b1dfe6480d127d7e1bdc72d4c45cab37a
+    fdescfs.ko  size=25752 \
+                sha256digest=b32d20e11d78f626804fd33528e39856a39ffdecc68921c1a3a13c6571407ce8
+    fib_dxr.ko  size=29544 \
+                sha256digest=63ebfcfb6cca17dda1687cde64f237030f5963a73622e6cd8bf857e70d7d085b
+    filemon.ko  size=26816 \
+                sha256digest=6f6b5227592b2465d2a5ff8f5ff9fad4134f6a85cdde83851698ba743ecd25f4
+    fire_saver.ko \
+                size=14072 \
+                sha256digest=acd33ce1345b5c8dfd6c9d7080453f4735604f0a2ab6bb73742a807a2f6d3cc8
+    firewire.ko size=130960 \
+                sha256digest=7d27469a6cc9fe3140b108bc2a8c08bd3ed1ce5002589e95d415d2c9daed363a
+    firmware.ko size=27400 \
+                sha256digest=4978af9e9c6dedfe938c619440cb80d88561e4dff55a7fcdc07620bb5b2fcc05
+    ftgpio.ko   size=18432 \
+                sha256digest=98c187bdbfc32dc4ef7c77de84bed1e35ce26c1b2a50bdd226589619c522a688
+    ftwd.ko     size=14120 \
+                sha256digest=f2e6128fe1d5d67446d7bebebb67be150b0d11aa6d1a231c6aa6e03652b9ac5f
+    fusefs.ko   size=163432 \
+                sha256digest=6589c74caff403a64a3c053616335144c0cc7f35c1d2834a931f7b40e4c37a84
+    g_audio.ko  size=20744 \
+                sha256digest=e826c7a1aa7233e42c77bbe1f5e8a89ca38ab1e5e82b3a6283f15356ea94b542
+    g_keyboard.ko \
+                size=18840 \
+                sha256digest=ee3b91a7746ffd09be0bf95dea0af0ab499fc70bba4d13b4d7f7749fc66e0e98
+    g_modem.ko  size=21384 \
+                sha256digest=81ce36afddbb34de64f47e96486fb7f072826ac147d4e600e1085134150c9099
+    g_mouse.ko  size=19696 \
+                sha256digest=7e6abcf2c96d6e279f1f2da37011cd6a8af3e52efe575d0da605a607f2f12fbe
+    geom_bde.ko size=76912 \
+                sha256digest=649f8f8b24dea1c32ffe5e0026320ebbe5b08852c62197ce599229b91cc8cd02
+    geom_cache.ko \
+                size=36632 \
+                sha256digest=50b3ac51f9c88577630c618919bce7c656e736c29e51ddba4fbdaac6e2ebeb82
+    geom_ccd.ko size=21000 \
+                sha256digest=cb72878d556172a82d4191cdcd58e24e5558669068e96dbac09ca1e08833c50a
+    geom_concat.ko \
+                size=35984 \
+                sha256digest=e5385419c997cbb89fac2cc657cf7748b8b4c8ddd24694481c73e2c52be5e9e1
+    geom_eli.ko size=117608 \
+                sha256digest=88d2b07775090108b2f72892ad4995ad69fba8f98a65e575df68dee267ac6a1a
+    geom_flashmap.ko \
+                size=15080 \
+                sha256digest=96db7a1bd2189f00abb2aee787e092f2954db8b9bb23c7f0015f583baa2a129b
+    geom_gate.ko \
+                size=39048 \
+                sha256digest=0116ea3673d5ee35e3f5adcc59f0980838b7c83b857b5c4340ce530cded85c3a
+    geom_journal.ko \
+                size=98120 \
+                sha256digest=98f08b5e8cd46bdf20b2fe197e29e22db1be0b4e8a80774fd677f37b741c0bc7
+    geom_label.ko \
+                size=44664 \
+                sha256digest=2379142020f16e261476204717ab8f82f2fbc62c4d4d33b021f012cf55ccdbcc
+    geom_linux_lvm.ko \
+                size=35624 \
+                sha256digest=d4514030ce27f992129183c8b57c6540b224c700bf21474db1b5b621b3ce7b51
+    geom_md.ko  size=50456 \
+                sha256digest=f148fa8f50ddccc4c78daf700055a8ddf5753e868acb6932b0213f165fcbf659
+    geom_mirror.ko \
+                size=137744 \
+                sha256digest=d5f009881011d0e4756472f530fe5923527952f204a4d4f2b35e8f959c3d5c8f
+    geom_mountver.ko \
+                size=27184 \
+                sha256digest=853be400db7205a379e65ef56f617779d95f2204969db110469d051bc20de166
+    geom_multipath.ko \
+                size=50120 \
+                sha256digest=daedd0e2f5abafd6c46a4fb50bb3d9806339c569ab5f0f0d8e34ed95c5690959
+    geom_nop.ko size=27456 \
+                sha256digest=07d48e527a01e37ab5f5c9213c98e8530c20788387e23376b4eee28d1790e3a2
+    geom_part_apm.ko \
+                size=18256 \
+                sha256digest=59f7968b5c0ec3c18926bc7b9a32b7a4d3825bc0d12f5938af8613f874a4a29e
+    geom_part_bsd.ko \
+                size=17664 \
+                sha256digest=b122a4b16eeb6305a3cbba850255d02ec41155f46eaed4aca076320f9f055240
+    geom_part_bsd64.ko \
+                size=26272 \
+                sha256digest=ea96438a7ce9b7fb899ac97be48c6194ac45b3cf14623ab94a501009d49a48af
+    geom_part_ebr.ko \
+                size=24728 \
+                sha256digest=143dc113d06e9ae9324dde1aa53578f64196cf2ec4cc587f86d157ffcaf9bae6
+    geom_part_gpt.ko \
+                size=36640 \
+                sha256digest=0e9c3d0dd6fb064555a719dbb4cc81bddec5eb9e89d08b2010a6de3956900257
+    geom_part_ldm.ko \
+                size=34904 \
+                sha256digest=63305d38cfb877700402b86b5e32c8b21c6d16f3379a5f034b3a2b13c9dbbd16
+    geom_part_mbr.ko \
+                size=21720 \
+                sha256digest=12ea938fff79b29397cad92bae7184523c3de578933af5ca3dfe249686518391
+    geom_raid.ko \
+                size=412232 \
+                sha256digest=861bab521e44de48fcc0c74a9852e4bb0481ce38e7463281852d32edccb3422b
+    geom_raid3.ko \
+                size=111904 \
+                sha256digest=3d04ae2071352e4bdd24565b1a8760d3f28549c5f73fa36ae11d107c69d43a9b
+    geom_shsec.ko \
+                size=28048 \
+                sha256digest=63ad2ffa18b252166ff3db0442247829dd0acc7d018f3422a3b7e21356569545
+    geom_stripe.ko \
+                size=35872 \
+                sha256digest=72033aadc081ea5ec2a45decde25608667525601d3ce5ca4a9669db09781b868
+    geom_union.ko \
+                size=34768 \
+                sha256digest=ca302359cedfd9aac53cf9e1311d8565876ee120730140a4649219db1f1c2de4
+    geom_uzip.ko \
+                size=40208 \
+                sha256digest=75456cc79c1e0c22453f05433aa4db41e58092afbd61887fbc82bfc52136538c
+    geom_vinum.ko \
+                size=155928 \
+                sha256digest=b8cb4a5aecabe93ab38ef60a51d777dd11a0fd0b9080cd6b2f54fae95366fb19
+    geom_virstor.ko \
+                size=55600 \
+                sha256digest=042d9060447701c1a0d36087d99baeb875114dcdedd7b82d25a97080856a0e44
+    geom_zero.ko \
+                size=14448 \
+                sha256digest=2ff7d4282879571beeefdf50d15322a002258ba846ed0917b2cd1ba4d5b250ca
+    gpioaei.ko  size=13824 \
+                sha256digest=377f644effe85d48dd2495f7f1cf443c3d9e48f132f5a891f2fc867104de9dbb
+    gpiobus.ko  size=61704 \
+                sha256digest=e2862989865da9935d592bfec86a5ca2d7af2c5e745eb7979599ad83c3ca4b23
+    gpioiic.ko  size=18048 \
+                sha256digest=e1cf128564e38a67769aec477de11647f65ec2170afcd86b8c648663d152faaf
+    gpioled.ko  size=14368 \
+                sha256digest=d32c6f22cb1d3836af242500c37e6a8d0eb4301bb7a9e1f0dbe31e3d98befbf4
+    gpiospi.ko  size=18544 \
+                sha256digest=d78dd8eb46fee752332938918a1a581f39eb16ea9514f248eed12a983f12e58c
+    gpioths.ko  size=14856 \
+                sha256digest=f8c692d0d3c6cd05941d28ddb093450d8347244d9b12040f52c68a274409f1ed
+    green_saver.ko \
+                size=12120 \
+                sha256digest=b414f96625fcde7329d311418bdae9564daa030a71d28f7bacc5b446f0fa9aab
+    h_ertt.ko   size=13112 \
+                sha256digest=a9ae22fe6d7c4132190b40cb0096e6c12ef8b7e141b24d250fb55eba5d2565dd
+    hconf.ko    size=17800 \
+                sha256digest=615c1dc5c7eaa2fea1573f7989d0420748fa44bad9f8765e569975af55b19606
+    hcons.ko    size=14696 \
+                sha256digest=e29ceb8b0c16b0b2d1c17912f86c4c5ae495198c5ff519095360b535246059be
+    hgame.ko    size=15784 \
+                sha256digest=e3415ed6889833845d239d1f6dbbd3d99a66de25d52fb0e0ebf38748ec4aafc3
+    hid.ko      size=29112 \
+                sha256digest=b0f1742f38a197663fec44d1633da75d9b30bc6a5a4b455a86f7a0cd67006f8b
+    hidbus.ko   size=31992 \
+                sha256digest=d5789270db1f3ee290fada37218b933b69c721f2b80ba60011fad6a7ea3f7dd9
+    hidmap.ko   size=21272 \
+                sha256digest=368bc424db8fe6fb21167944da035851e29966d8e31089dff0942301643720c5
+    hidquirk.ko size=25528 \
+                sha256digest=92f451a6b57769d7434086064f28a426899cd4f8400936d4c0b644121805d99d
+    hidraw.ko   size=32680 \
+                sha256digest=ee9be89278e0853c9d4f8c5a2d8c16b503fe0456abafe33842749f46c93f48b1
+    hifn.ko     size=51224 \
+                sha256digest=9dd78525f7caf80563fa5460fc8655d1729d1443abe2735c9211a23b525bda07
+    hkbd.ko     size=69136 \
+                sha256digest=d5cabf153073e18e9e9905ca051a8270523e00e15e8db3c65761cb8cd5983602
+    hms.ko      size=16824 \
+                sha256digest=a6a5bbf6a1ee650a2b41848ae6b88a5c40ff684d05adc2293a89b5572ae4d4a2
+    hmt.ko      size=27888 \
+                sha256digest=480459c860bb46a90bf0ac91e113b5d43d560dc4a532f9993a8c8a9c44ac91fc
+    hpen.ko     size=16368 \
+                sha256digest=39f6baa172a358d824bbe0b49ca6aedc9e9fc3cbd20231b4055c298fa3123ec8
+    hpt27xx.ko  size=1163664 \
+                sha256digest=5be3fa6c504c47fdd81876af0dacf196ab870519df0bcecf223743f2498a21ed
+    hptiop.ko   size=50536 \
+                sha256digest=4951b1393036f374d2a0f7d9d700ed7450b22485fba64c036c5f02306a05dd90
+    hptmv.ko    size=203976 \
+                sha256digest=414eaa3e6b50abd5b03e4b09fdd8c2289c203e23871df5044a20fa5c2962a978
+    hptnr.ko    size=539960 \
+                sha256digest=6e41fb8a6adbcd18d3bd67739fa02ec82e6e2c830c3edb24841c7ac788ba15ba
+    hptrr.ko    size=644224 \
+                sha256digest=c34b4df3cdf0ad319fb7c0237c988945732ed90cc14d0411eb240ed0d4ebdd28
+    hsctrl.ko   size=14416 \
+                sha256digest=7a21be6564fa4389a8b2c112c5690b2fb50ed9a96b0e22dbfd3478597c3b2c22
+    htu21.ko    size=19800 \
+                sha256digest=0325d8330c21018b95cade4b1524914970b1e6c594d8fdde7864a39664776b8a
+    hv_hid.ko   size=18968 \
+                sha256digest=ddb4e0d78ac879635b90f29b104bace8464bdb7be73f444be3687c4cb9c524b3
+    hv_netvsc.ko \
+                size=153744 \
+                sha256digest=360866a4f01e7c848f4670f23e8bb351a5b6a8fd663ad9d407d8c7dc8dd9db06
+    hv_sock.ko  size=43328 \
+                sha256digest=3035cfc75717fd630c68463df6b6ad51243246c25b8184bbe78a443726752e76
+    hv_storvsc.ko \
+                size=39848 \
+                sha256digest=27a1eb04380ece00fca8ddf73f387f79a3a38ccb0f755044830b2229be177b52
+    hv_utils.ko size=41824 \
+                sha256digest=8ef556bda3f7bc58e5e332657bc7ca2a46b8615febbff2c574f3ba58445586a7
+    hv_vmbus.ko size=110768 \
+                sha256digest=1298ba5985cd839a177ffc5f318fb92bc21cb407b620cb7ca609b7b588b80acf
+    hwpmc.ko    size=151608 \
+                sha256digest=43a53a938917c1d60da96fcba6fa9aada6f18c033409175a5782b28656f2e6c3
+    ice_ddp.ko  size=1364896 \
+                sha256digest=88feb47b149e33df93fb985941c61ccb3673f3adaccbc89f3e8bfdcef1ce7b20
+    icee.ko     size=15144 \
+                sha256digest=ca849fb3abb92dee2d0d027dc9cace8410e53709cec7ff2213c4e77b7a2ee844
+    ichsmb.ko   size=30760 \
+                sha256digest=6f2bf809c012ee412b72fb7b4cd61ab4520d99b4681dd661b2a1949cb176208a
+    ichwd.ko    size=34520 \
+                sha256digest=4b8e49656dcbfcb86ace4328100df6c651e93428daa50d0e5ff1b1af08a66ebb
+    ida.ko      size=33360 \
+                sha256digest=fe66046570b0591def875afc7727685f325cfe07071086bc14340c5fd9cb4dab
+    ietp.ko     size=19992 \
+                sha256digest=798bef39a8db2072f86e037749f51c73b49b4e735076074f00d2e2eef2d2aeb7
+    if_ae.ko    size=50776 \
+                sha256digest=8822c2c203379f0ce011755506c8e92d540f654d9ffe616d31ca9f50d0220407
+    if_age.ko   size=68272 \
+                sha256digest=faba3c6d7d7e23512e711ad38da3fdcddc1f4db548dbaeda2447cc9cbbb5803e
+    if_alc.ko   size=83104 \
+                sha256digest=3b77542e26524a8966f145897f5a7c7835e0efa120623f87ff02fddc8949bf59
+    if_ale.ko   size=67008 \
+                sha256digest=87dee9443c9e1c9325dc52fe3ff9f3128dff41fac5b3fad48625fc5f17a708f5
+    if_ath.ko   size=15128 \
+                sha256digest=05234cb1470cac0cd6ea952193e4f2d47b11da96db95cd8013f34b0c1e42f903
+    if_aue.ko   size=31592 \
+                sha256digest=aea41a90dbaf691fbf4f314889935f277f92f1437527081a2f09c90d21769d6c
+    if_axe.ko   size=39456 \
+                sha256digest=53abac49088f5c7e0b1a016df18627d05af270ec45efb5d1d579917ba3f1fff3
+    if_axge.ko  size=31024 \
+                sha256digest=79df269f7231db8feab1502bf3fa539ed9db7bac8f37d218b4682caa44eb0c88
+    if_axp.ko   size=239648 \
+                sha256digest=cf0bf6810a4dd2dc40e4afc26f5182ae92f9c9c7a468de7883ecf8430d970d68
+    if_bce.ko   size=352272 \
+                sha256digest=1f3a6042a224c39f9d7abc53a6b2339df29747f2ac2c5ff47f93e5d427d34e55
+    if_bfe.ko   size=41768 \
+                sha256digest=bf9f98b00587960a251e6d3c25647eaeb77172c46f66525713ac0a3aa9c2ebf3
+    if_bge.ko   size=129616 \
+                sha256digest=e41226be0a92ba892f3f81d708f9f7a2e36dd4bca8267c58279073a06c98dcb8
+    if_bnxt.ko  size=385312 \
+                sha256digest=548f61e25483de4bca971c3a1fdc679257de317ddf9234381a41decc65ac60e0
+    if_bridge.ko \
+                size=62680 \
+                sha256digest=b77163648ad998d6aeebcbd5a02a32c8841a76cf31067173599fdeb466ed8b69
+    if_bwi.ko   size=170056 \
+                sha256digest=e582189c55522a7509a414fadb75f9b66a6cdab688bd2205538dd1ceb4f1ccab
+    if_bwn.ko   size=297056 \
+                sha256digest=0d1e867e53006d97a977b9eaa57bd65e187f9badbce501f8ec3f2e342ce4a611
+    if_bxe.ko   size=2602680 \
+                sha256digest=37157df0c3068bf45b39ef033b3b977a363b99e75385185e0c9d94b760330851
+    if_cas.ko   size=54304 \
+                sha256digest=f5d7592c09fca25b43834a243fe991654d9f8a622c98d894affe9363923db821
+    if_cc.ko    size=11592 \
+                sha256digest=13816dbe937a4995e8f156965b7e1d0ee2fe1366eee44510d54ad694d8d1762d
+    if_ccv.ko   size=11608 \
+                sha256digest=2ad95bbf4da8aa091e2c87189bb1259731cb544c661d6f5c35e176825829a420
+    if_cdce.ko  size=41560 \
+                sha256digest=cb95582a3b292ed28f7796fc49971b592fe8d04dea76af8ea13f0b70a83c5591
+    if_cdceem.ko \
+                size=29424 \
+                sha256digest=f9c30dd7d13075e91db9a1f8e1bf4c55b794b23171dbff67e252aa9b5921d0a1
+    if_cue.ko   size=20824 \
+                sha256digest=302fb45c09ee2e02fedce58da1033058763e32f679d5c564ff74a1cc14b88b23
+    if_cxgb.ko  size=295160 \
+                sha256digest=6591f6a938b704b436082cca4a63cddfd29c959639a3aae8c1134b92850539d9
+    if_cxgbe.ko size=856448 \
+                sha256digest=38b362de455c0d4c01bb95a97b7e59579b7d923f320ebc6dbd8fa011b4a810f8
+    if_cxgbev.ko \
+                size=42992 \
+                sha256digest=61f58acc8b49fac29ff520aa2e8b6411d1bf9ebddf6f0c7b61156572aa741f84
+    if_cxl.ko   size=11608 \
+                sha256digest=c996849e744d73be3756eaeb1813e5d51683e1489a90b969b7200d26303184a1
+    if_cxlv.ko  size=11624 \
+                sha256digest=1844cabc34c793ed36d251b39087bde60e9942ed8961fb39ae2e5f991757e2cf
+    if_dc.ko    size=72344 \
+                sha256digest=d9de943d46d82b9df3b2768b85e004d2f51ee42deb1ad5740a8d23ee0d438a14
+    if_disc.ko  size=15240 \
+                sha256digest=ac227f0540a5dbfb04c1688bf68cadb7f7a95dd3199e5dfdd404a4789e0e9412
+    if_edsc.ko  size=15744 \
+                sha256digest=96ce35508952e62b7a57e34234ded286c0f81f2e6c0e22c9ce722af8cd2dd0c9
+    if_em.ko    size=490928 \
+                sha256digest=759db93404e62ead72c9ebccdc9f1c2e74647b847428d881f565d13f726ac29f
+    if_ena.ko   size=217504 \
+                sha256digest=523f27129c409df8732a359a0a8b7fb668f851b4b575c8c6abb92c020afc0f8a
+    if_enc.ko   size=21184 \
+                sha256digest=11b94779c2c77906c3cb089c9c2ec0458a599d97509cee46df2ac09f68c50d45
+    if_enic.ko  size=67424 \
+                sha256digest=9699b61e2566f20e2b963232db9432b1df95ce7179e8c32ec44467b4c712be76
+    if_epair.ko size=27072 \
+                sha256digest=99e0d18c36c4ee56db80620b6b5c4a8c775560b01658c406a3e6c947290b5b5f
+    if_et.ko    size=60128 \
+                sha256digest=526e62fca4ded44fb3629e8d541aef147d4583fb0e5f9a5a0c23808005e3bd74
+    if_fwe.ko   size=21944 \
+                sha256digest=400df708a7a95dc77a02a2ab7183379ed8b60cbf9ff01da854cbe2f2a8094a4a
+    if_fwip.ko  size=36536 \
+                sha256digest=80d12db729105fe61a554d1c1813feaeabc578f3b89d15047f648e310572ca38
+    if_fxp.ko   size=68232 \
+                sha256digest=316746c4d0fd5243d11f1c777707237f9c1e4fe5c6aba003f0f3c8ea716cccd4
+    if_gem.ko   size=44936 \
+                sha256digest=7a7cb05d48209ea59f2952844f8a67dcc75625cd515e12c1ef46f859cbfdb6ee
+    if_gif.ko   size=38256 \
+                sha256digest=00ab1fede1d65278057d6389f209f0d2edb1dac750ba0075153ae89c46e38d7d
+    if_gre.ko   size=45360 \
+                sha256digest=0d16d7aa1365c0d7907b308bd8e6e6d7d3cf01696e94d1231011c2ae89c079d3
+    if_gve.ko   size=111136 \
+                sha256digest=bc52570a134d94f3bee821e7b0eecd83819e446c6070291d47a2479eca4fd016
+    if_iavf.ko  size=123888 \
+                sha256digest=7b751262b1f24864e02bef0a40e08976bcfcb4fd7c51b47d926ebf39435488d2
+    if_ic.ko    size=18776 \
+                sha256digest=86ef95742cf7a795a1cd3f94194229e14880cad9e423f60ccf4fc1526bca6d02
+    if_ice.ko   size=657832 \
+                sha256digest=ca57bf18a29a4134f07bc33f77f05c91b9c258f24739cd50ee50992997ce19b6
+    if_igb.ko   type=link mode=0755
+    if_igc.ko   size=107312 \
+                sha256digest=a08f40faf15bffb786f88ab679cf1f4bf51ac55d4c0f408a7487a6d933d3921c
+    if_infiniband.ko \
+                size=15032 \
+                sha256digest=6f4ff13725d64d6de6382e34bdc3cd59b19f0c418fa27c9a5a1f1ed3fb2ca2b9
+    if_ipheth.ko \
+                size=20336 \
+                sha256digest=43b63d4a7b3b660d6f00bfbee7cc162734e5ff890b2755c0445fc199d9d247b0
+    if_ipw.ko   size=63264 \
+                sha256digest=789a348c0d7779d6948b529d139e7e6796ef0f02a2fb57745e5027682b5bae4f
+    if_iwi.ko   size=85072 \
+                sha256digest=7441f2ba9d410bdea9e7e25d360c4ddee6b1b94b60c2946d00ffc12b92b17ac3
+    if_iwlwifi.ko \
+                size=1344040 \
+                sha256digest=a5e862c71e74e7580bfceac2affe2cb0bfa3964fdbd25e0aa067f46aa0b8b12d
+    if_iwm.ko   size=184344 \
+                sha256digest=f23b9e4667569644024510eaad4f7f26b910ac5b2faf97d756441bbbba0b49bc
+    if_iwn.ko   size=132848 \
+                sha256digest=d90372677e8538707fd3f6c8c2273fe0336d395cf7593aeab7b94396d1191981
+    if_ix.ko    size=334176 \
+                sha256digest=6998b47c9f49df06a97a86b0921e384d0975c3f14abae995077da249caa11ee4
+    if_ixl.ko   size=349984 \
+                sha256digest=855b4029cb84d90e963d81161905634549dc446f7e5af072eb928e2fb60aa231
+    if_ixlv.ko  type=link mode=0755
+    if_ixv.ko   size=259616 \
+                sha256digest=889d09e0bbec2fd33a43ea8bc30ffc09eec99a53f4561a428e9b9f0260f8bd91
+    if_jme.ko   size=63800 \
+                sha256digest=5e64d72e355e0f0c31fbf1d827782de28bd2706efb2d0b4777b0198f72427c27
+    if_kue.ko   size=26456 \
+                sha256digest=9c029083256073552206a969aeb3dbb0be4fbc17e4b10264449ce1243456c43f
+    if_lagg.ko  size=93592 \
+                sha256digest=6225c2053b05b559a06ea129fa9743549009920960076074884ec9dee65a4293
+    if_le.ko    size=38984 \
+                sha256digest=f2fae4e1bd04e3a4a3fd0fb7bc6b98212933eb9e7058d18cd720325496fd60a7
+    if_lge.ko   size=33312 \
+                sha256digest=5c14b2741674a8390b0de62f70345c20ffd827318288043fb2603edad1c2b66d
+    if_lio.ko   size=1449048 \
+                sha256digest=5d8acad9ac51da7cba14aa6f1c92d1685632a9d6c78a2320338787ed67dd4534
+    if_malo.ko  size=60760 \
+                sha256digest=476b0bfea65c3e188e502ecf84bea164a2b4386d7ed9f7223caefe903df9aeee
+    if_mana.ko  size=116840 \
+                sha256digest=8269ade787a37138ac77381af526302354ef85d48c004ce2c0dec0b8e1870d50
+    if_me.ko    size=27128 \
+                sha256digest=ab5424e5daf0f385eaca3f600597d71eae7af9fb61ca91e3d2ea6ea9121c6b21
+    if_mgb.ko   size=33392 \
+                sha256digest=66693fa81c404125bca268c7c5fb2c2fa254e2372f56b6d616fbd839b72c444a
+    if_mos.ko   size=33968 \
+                sha256digest=bac2f0230f93db33f2a652b9d67d667fdad546a14c78cd0fde6adb507ff07b75
+    if_msk.ko   size=90880 \
+                sha256digest=15560deb54e19987bb3213aa78c3818a742222b800264100e5d11d702396becf
+    if_muge.ko  size=46104 \
+                sha256digest=98f5ac62e09a680409d8ce36b82da364b55e8b821ac398c4469be03dc2354f02
+    if_mwl.ko   size=129296 \
+                sha256digest=e260ed96b844377e51788d5d323a6d362a43a0b51b2a8fe5c0fbe3180ff7a987
+    if_mxge.ko  size=94792 \
+                sha256digest=cd7cd9455b11ac3cc423e9c514472344bb1c40533602a5468771776e18bf8090
+    if_my.ko    size=38304 \
+                sha256digest=8e2e4ceeae85cc3dfcba95555fe09b4b72171a4dc00ed65bf9d712c49bd7a139
+    if_nfe.ko   size=69216 \
+                sha256digest=ea4ae3e27fb42d1b350eb8d70ab9ad69af6940a5be0f4c1bac81803828a775b9
+    if_nge.ko   size=48024 \
+                sha256digest=9a659194f40af9c083a20686d38d0d64fdb69cc32b141f6a76176fafc9554928
+    if_ntb.ko   size=21592 \
+                sha256digest=b4dab834eb50691f97de63516e76871947091288ff8b9d77f9bffa68e46e1d59
+    if_oce.ko   size=145104 \
+                sha256digest=e05321562a685b38ea5c12ae32c60145cc205ec74b58130386c903fa84bc85e9
+    if_otus.ko  size=88360 \
+                sha256digest=34c6cda57cdf5a7eda03795109fa77fb300a8fc0393e24e022ad1bfad550a71b
+    if_ovpn.ko  size=57576 \
+                sha256digest=ba361e1fd54c3f71e89bd482b26bcb8d599f9b2d52342d22dd161ca0a82fa5a7
+    if_qlnxe.ko size=2240392 \
+                sha256digest=03806dfcb16a203714e72fd0443566bf8ad6af92dcc8cccd296458c352ce213a
+    if_qlnxev.ko \
+                size=2128016 \
+                sha256digest=0c99a7af499bf0a420a45357912679317ab92bc0277d8a7ede8928e826db7810
+    if_qlxgb.ko size=106256 \
+                sha256digest=c16a98d2e854f1f2115bdde6b6b2ffd8dffaacbf6e6917b063a09c1de55bcfc9
+    if_qlxgbe.ko \
+                size=2249928 \
+                sha256digest=ed458137ed1a50cef859d7d65eed9ea7f47c103e7144c68b615c64d3bc2cfd67
+    if_qlxge.ko size=124688 \
+                sha256digest=8e435dbe7efb7e3ff32b800d5f5db3cdc19284613f2b660ce176c1071db61faf
+    if_ral.ko   size=173944 \
+                sha256digest=98407e80efded469388f3ffae4abd6a13c533927020fc15b9af84520f492bc3d
+    if_re.ko    size=77432 \
+                sha256digest=184232338284ae07ed6bbb136405e7c737b9a8fa2739106ebaec6a0208ac6d67
+    if_rl.ko    size=41792 \
+                sha256digest=03c3d8c9b88067c6292d091ec8140937b70c7e68dc5719ea22cc059e6113a85c
+    if_rsu.ko   size=78520 \
+                sha256digest=3064a7cbd14cda1195b1cee2b1f1931bb5adadcbbbe14990b4ccd3d60acf535e
+    if_rtw88.ko size=1249464 \
+                sha256digest=69140fc84ef33b201d91fc1610faf02133681339916010bf97280e74e6f6cd4a
+    if_rtw89.ko size=4212448 \
+                sha256digest=8b34e7ac7960b44a8470d502f0da5814ac8f0a64844050e274c774d0b4d2f2f4
+    if_rtwn_pci.ko \
+                size=66544 \
+                sha256digest=60f004a8cce90005431e792550460b47f9077e9d51570d531be7b0d5c94dc943
+    if_rtwn_usb.ko \
+                size=108416 \
+                sha256digest=f69ff62b74395029627f94d14579a40ce7f81470d23ba6672e3732c111357447
+    if_rue.ko   size=31960 \
+                sha256digest=1a14ac212f9f4625ec66bc0a35603b0137482ac311fa9793300bcc46217d7d1e
+    if_rum.ko   size=69312 \
+                sha256digest=a1bcf40b41b0f2f9af369f8289c64ec5f0d9b535f2cd1e7603594091c979c01e
+    if_run.ko   size=109608 \
+                sha256digest=50a2ef40cbcb6ad595e46e914501dc6a7033989d4a45383cf5a7a4020202d0ee
+    if_sge.ko   size=40992 \
+                sha256digest=4c3243d05b5126b5dddab2f7abd49b30c31d20d9664869450036ff832454ba41
+    if_sis.ko   size=41032 \
+                sha256digest=b7a39258e66b54113d57accf89b899bf35a26e3480edd7693d01c5732532bc13
+    if_sk.ko    size=65184 \
+                sha256digest=e921001d522bb8e163525d87f3d220a6de6b638a75eacd39014e090933a10580
+    if_smsc.ko  size=39256 \
+                sha256digest=be367d92e4d1da74916e01bbbd6061c6d382ad3c6c3e5f8aa68947a857680393
+    if_ste.ko   size=42256 \
+                sha256digest=629caeeee43d01c27c609338188531703649e000611e4fc438387f3e99667af1
+    if_stf.ko   size=44624 \
+                sha256digest=98108217e3aab225b473e660a06c7caeded09e8ffa94e1ad9229f09c81156914
+    if_stge.ko  size=42744 \
+                sha256digest=4ec1f321173e9b7a262877432691e96c1e0a1d08d5bfd6d3102cf88183774a4e
+    if_sume.ko  size=35624 \
+                sha256digest=7fcf369f8218830a276d72424759744fbc1e9c6742d3525a694334b63bce02ab
+    if_ti.ko    size=218416 \
+                sha256digest=153e983ca5e54316efa6ede2ba291e57dc46d40c7f757fbaa0276a62dc469b1c
+    if_tuntap.ko \
+                size=61104 \
+                sha256digest=77594d8a37c01ca7ea59a0d6179d2ce9f6eb48341fab436b72d7b0963f944c1a
+    if_uath.ko  size=48896 \
+                sha256digest=b533b9a6c56b24a5d4906308aff8e724783922329c3ea7a41aee433d6e372b53
+    if_udav.ko  size=28488 \
+                sha256digest=728cd4aefa86c77e8065da0262e9704a34a9f7ed117ddbea2b954155e7b49866
+    if_upgt.ko  size=39472 \
+                sha256digest=42f0306446b06369544780c93e05f37b8d42ec57ab4579e06e5ae9bc7d1facf8
+    if_ural.ko  size=52280 \
+                sha256digest=7d8d3a726fdfe38bcebe2edb32138cc14e1d1bcac5164421d01de033f03a6610
+    if_ure.ko   size=63776 \
+                sha256digest=cba96edc2f7ad84746a02d8fc8a590c0d2f143d6b4cae162ea069eba3971117c
+    if_urndis.ko \
+                size=30072 \
+                sha256digest=cd3767498896e06005ee1f77c3589c1fe016574c5e0561e2081804e0b73e36a4
+    if_urtw.ko  size=90400 \
+                sha256digest=deb23798b1ea802b0c244503d6a1a1cf0989ecb5f2f1bf3bd3c7cc2c64830eb3
+    if_vge.ko   size=55936 \
+                sha256digest=8b50da2f18a6bf8e3eeab934d10727dcf78d05dc92cb0d92d2f002afaa104a1a
+    if_vlan.ko  size=44752 \
+                sha256digest=cd1e27da1ad515cc56df34cb1ac0f4e3ad01b0d42bc221653a63d793cff340ed
+    if_vmx.ko   size=43144 \
+                sha256digest=5d79af16dae4369449d2b7253d16490ca56a109da5369f900d7cbf7d6e47653a
+    if_vr.ko    size=47048 \
+                sha256digest=bdae30771c00a098f1a35c4c9751d62c832d1b385b13c71db7c1c0ee0ae077f9
+    if_vte.ko   size=41408 \
+                sha256digest=47dc939906080e78b494900340ee9235d0f7488f00385bdaf5bd950069c51b57
+    if_vtnet.ko size=85336 \
+                sha256digest=0aaa14f77b6796b56b722e5302baa39bbb46c4475ac62877dd0c9cbc93ade6bf
+    if_vxlan.ko size=56872 \
+                sha256digest=f0d6f613ae2d4a8226a4717caea14f2fa07302e9c59350ca09aeabb57bbc37bf
+    if_wg.ko    size=123680 \
+                sha256digest=a45d0e58c9bfeea76b903ad5d700448a876a7b81e7bd43f99e0353d9e8061450
+    if_wpi.ko   size=104728 \
+                sha256digest=ed5011e39d75eeb17da6a4a48eeacad9124a4eb1f1f1d3a128bacb7cd0faba6d
+    if_xl.ko    size=62472 \
+                sha256digest=af3994a0fe3803c449351bc12724421fcd6a585e9206cd3f840bbcfb2b685ebf
+    if_zyd.ko   size=86096 \
+                sha256digest=1fc2dbe9d83330f94b9abd8e59e6dca124355c4b6d567b80e01832a9b4972da2
+    iflib.ko    size=141136 \
+                sha256digest=bc9fdfd2dce44804ca3496475625a53940ae865ba4d38638b72843f062777f8d
+    ig4.ko      size=50056 \
+                sha256digest=253151f577bb250e609cfcb60ce3daf42679a5e7a22b773aceaa2e98f2111304
+    iic.ko      size=18392 \
+                sha256digest=f0758743763cabfe6bdab63f3e73cadd3ba00cfadf4c58d7ca382e5aac17cbce
+    iicbb.ko    size=26328 \
+                sha256digest=605c20ad3b425f087cc324d09737b23d72b140218a33d86485013e505cc7534f
+    iicbus.ko   size=44792 \
+                sha256digest=f7412b97a9d7013b821a4e7dbe304a9f4e1797aacdd184cda6e92955f579bb26
+    iichid.ko   size=28032 \
+                sha256digest=aef78c097a0083e68ba56040d0eb6d35dc4f3b269319afc2719371bbcecc8560
+    iicmux.ko   size=16040 \
+                sha256digest=7a7616b5c0e6f180d11d5c9441bef2fe53725cde4c37ceb83f64fd69eabe263b
+    iicsmb.ko   size=18936 \
+                sha256digest=fffb8dbf449765bddb527559a335230288f9e85d9b094a38d25b3ee24d23b772
+    imcsmb.ko   size=19776 \
+                sha256digest=cf4d271f8dcd78b32ffcc86f6186e84a334c83796c17f36369ae48270e44b7a1
+    imgact_binmisc.ko \
+                size=25704 \
+                sha256digest=a4c8b7810446af1c52fef61e863f94e339b41a6075c3e73ed983c115397d0d77
+    intelspi.ko size=28472 \
+                sha256digest=c779deecf497fe5385e1c56d2991fda698b665248889aba73761b9048e278db1
+    intpm.ko    size=25728 \
+                sha256digest=1dacc204842433755f72f3e3ccd85b9707e584a5771742d4eb8ff1af5e2d8e6a
+    io.ko       size=12624 \
+                sha256digest=e0195322b8bc4e1f201d5c3a648ea05b62f2ac97e985390dbda63f77857dc66b
+    ioat.ko     size=73856 \
+                sha256digest=eb0f70b724b76c2989a00c26b48a13191556ad958bb161ff987cf8c6e5c92285
+    ip6_mroute.ko \
+                size=39208 \
+                sha256digest=8381743c308bf74ab0fc984eb95956938f0e1f56b16e434049fef2aa9af1ca7c
+    ip_mroute.ko \
+                size=73904 \
+                sha256digest=28e09aab05fa4632cde38e812bed747d2f4d8da480b4898f447e90d71a64a7ad
+    ipdivert.ko size=26928 \
+                sha256digest=cc07b86e5146e82e4bdf4011df046933969aca628f18d51c4367f7a1f9990592
+    ipfw.ko     size=302832 \
+                sha256digest=ca847e90414f91fe5e6d03f5862d4e1ce92de68c63b58805f2ffb14e1a7ab212
+    ipfw_nat.ko size=31856 \
+                sha256digest=5d875a26891b4abcf1626d8860ee90b7f71ba347372cb2fd0d2229cbfafbe64c
+    ipfw_nat64.ko \
+                size=109584 \
+                sha256digest=e0c05954f800f2a2edc4db454caf31f5aa34c518b7e265695fd09bda25d0f92c
+    ipfw_nptv6.ko \
+                size=26456 \
+                sha256digest=9ea822a754a8ebb5fe0de138734ac84f270eb5b01ca6a3207c8fe4395b482ba4
+    ipfw_pmod.ko \
+                size=14768 \
+                sha256digest=ee017a5172da30830ba2e974a1b8c690d5b77b16fb37bf99013e20c29ca20420
+    ipmi.ko     size=80280 \
+                sha256digest=a8f4b39ad3e8c775091ec2b7cfd682744d4306e0bc27dd027787dd17751abf34
+    ipmi_linux.ko \
+                size=12680 \
+                sha256digest=3ef82198bf6ffb25472daf43cd8dae900933f50d33f51af8619cf685b4dfe8b1
+    ips.ko      size=43456 \
+                sha256digest=59864543dbdb52981d0a2155118d1d9c485129ce69e3e21aebd3f49401a9613b
+    ipsec.ko    size=146736 \
+                sha256digest=9f4372c33081d83a4f0cfd2e1f28b551236cb6f3399a6fb6f9bdfa9c9813a11a
+    ipw_bss.ko  size=221880 \
+                sha256digest=6b34d6ad8c39889023e1a43dbc5af640ed1a88b924d3e54fe52efd5c34c91c24
+    ipw_ibss.ko size=213848 \
+                sha256digest=e02e537c705714a4d39e84b54203e41c6d9abee07ad7151fabe7fa2364e23135
+    ipw_monitor.ko \
+                size=209224 \
+                sha256digest=30c25225d0a7f4f6c04aeb049d3a3bc2e743cd17c4d55a6bd91d7d81e393a070
+    isci.ko     size=435192 \
+                sha256digest=44506e4cc2e16f24dd6caf1051e12a22279e8cfa35fe52621fa3fdcaecea6e4d
+    iscsi.ko    size=111400 \
+                sha256digest=b5fbc37cc0d56072ad3070086458ffe3abf214d1d8663aa2e93e4d5f5625edf9
+    isl.ko      size=16152 \
+                sha256digest=9a6d2fcd635b22e7a13766f6bbd2455aa36517872f3601df99d06cf8a51fd1a2
+    isl12xx.ko  size=14328 \
+                sha256digest=ed4fac6c867ba62d3d5034e5ef5c6d90abb926614f516358b7e293f648a80788
+    ismt.ko     size=19048 \
+                sha256digest=50c8eae2d7a8e6be8da2155e72967fc7ed9817d640c589559432f6a104a53865
+    isp.ko      size=221760 \
+                sha256digest=360a1cfd3901f8e6882937d11e586d1e246a3a6b17ea145618508889eff24314
+    isp_2400.ko size=273800 \
+                sha256digest=082931cc0b19c413a16e030779ad7b089db6cfec3a7e606bcfa6c8798941c8bb
+    isp_2500.ko size=265608 \
+                sha256digest=f87cb6cca919d12060f652fe689256f1d94b443e1e631aa45959c182f4a14e4e
+    isp_2600.ko size=368008 \
+                sha256digest=35cb5c21562403ced2e49f13d32f1546c8c54567e8a1ba80a53464e4b2a251f2
+    isp_2700.ko size=449928 \
+                sha256digest=19a5d4104b69ffa610f7f7a1f917a41b591a2396b3fa57840ebd717b29521b28
+    isp_2800.ko size=621960 \
+                sha256digest=48c872e820419ce6b016112aed58119dfe38baea663b91ebaa7c28aadb4085c7
+    ispfw.ko    size=1942072 \
+                sha256digest=d23387d4b0eb307d8e14b8c133ed8d735cf53c7da1e57971a8bd5fa841a80e26
+    itwd.ko     size=14776 \
+                sha256digest=bd9f7b24ece62e2a29013d9c5e3b20162887db19f587423975fb46c324814b7c
+    iwi_bss.ko  size=203848 \
+                sha256digest=ec455995dd73de1aba5b6f7503c775adf7c9a060d9fac6897fa71a5d31b44c46
+    iwi_ibss.ko size=198136 \
+                sha256digest=a60638b2539e8f850b4b6ac7f17a7b3a36cbe148970dfde08eea0f6dff4eac61
+    iwi_monitor.ko \
+                size=200600 \
+                sha256digest=9b00fe1eb664553f8cab79bdfa53b9fd002cddd65ac611e39900057bb1379185
+    iwm3160fw.ko \
+                size=930608 \
+                sha256digest=8440caf7d0e778ef41bed0ac274554042f8cd5420b9cb63056eb54363961c130
+    iwm3168fw.ko \
+                size=1040368 \
+                sha256digest=971a554e258274610ebb1a5caf97e903ae65c925e79eb0a72b4e00481b173389
+    iwm7260fw.ko \
+                size=1061680 \
+                sha256digest=050369f067e47437a57d730f0a5b8a65190972bfbe6713a99a17b61d479c680a
+    iwm7265Dfw.ko \
+                size=1040672 \
+                sha256digest=ed770c2393d24dd3d15d5799aec669ac0ec4649e0c2bf3c3e7938e6316d8af71
+    iwm7265fw.ko \
+                size=1192752 \
+                sha256digest=234f526a8062b1a4a0681f6a958a6576586684abd6e6f6e425cf1bc97ad6081e
+    iwm8000Cfw.ko \
+                size=2133216 \
+                sha256digest=cf82eb4e4bdff1ca5f3e1bbb03ce11ab7547815d2b53d288a6eeeb0d44e4d8e8
+    iwm8265fw.ko \
+                size=1824320 \
+                sha256digest=e105938ce4a7566e30e27cd763af6b7323fd8b773ec8fe97498f16c6969b507b
+    iwm9000fw.ko \
+                size=2690624 \
+                sha256digest=9bab08f01cb67631d3ab47c1c9cdf272f5d5e69b8b0be504500c222580b4a0d9
+    iwm9260fw.ko \
+                size=2690432 \
+                sha256digest=3d282e1d8c47ef7ccbad6d2323338c4248232e43f9948f4f537831fc59a6a546
+    iwn1000fw.ko \
+                size=349880 \
+                sha256digest=64c18c7be82195096d5f13ed817362e306ff5bd696356784c079a19a48ff3deb
+    iwn100fw.ko size=349920 \
+                sha256digest=0f6fabd4bcf810e5396be4778b655dd38d4d453c31951cc3def20ddcb92cedfc
+    iwn105fw.ko size=702024 \
+                sha256digest=9eaf8292d169a95422d4dbb1fecee5debb5783d92b23e19f3f49329e827e4aa2
+    iwn135fw.ko size=713576 \
+                sha256digest=5beb13eded4c2c6b66bd3adf19bbb3e24c47b9ea23c909785a8f11cce30d366a
+    iwn2000fw.ko \
+                size=708240 \
+                sha256digest=c797b9931eeb60036369a5f6c7a4e43075f6f4ea94f87c7035756249931486f5
+    iwn2030fw.ko \
+                size=719752 \
+                sha256digest=557573c3ab30f9f5468a571df7517224349ad238329324d57106b155c0dc6ee3
+    iwn4965fw.ko \
+                size=200336 \
+                sha256digest=d66ad49cbdcaba9e132320f4fc65d7f13337a7d7fc79bbdf7b15f8e3a8504d0f
+    iwn5000fw.ko \
+                size=353056 \
+                sha256digest=71175f4442eea7364623bbde12fba54c4ac01c314efa007a13395b1c667874e3
+    iwn5150fw.ko \
+                size=349760 \
+                sha256digest=07c2e99f83d280064061de159d2de77d0d6807e6cf046842bf2c249033b586f1
+    iwn6000fw.ko \
+                size=466968 \
+                sha256digest=14f2d1c110f7891e17aa1ab3e59dc8abd963366afef78d11678f59e24398560f
+    iwn6000g2afw.ko \
+                size=689704 \
+                sha256digest=a84f15122438554c44e2574fcd1be41ffc12dce5a386888ff670803f99a94eff
+    iwn6000g2bfw.ko \
+                size=691848 \
+                sha256digest=79cbb20f35a4457e0ac9179d20e8b32c738b50bb81f1a66ac8636dcffa477c5b
+    iwn6050fw.ko \
+                size=482144 \
+                sha256digest=d31071b37c26ee1b9fe7af0e6a189a1bf740472d33e1d2513e55c87887f746c4
+    jedec_dimm.ko \
+                size=24904 \
+                sha256digest=1270e52b88472a550e81dcb7f5167dfd9e03b6afc7cbf8f6a17b21aac6aa8e3e
+    kbdmux.ko   size=46752 \
+                sha256digest=cc4d2fc54752c2a04b544263fd79d21e2ba2c73aa656d010e82a28e501db6c6c
+    kernel      size=30435416 \
+                sha256digest=4c9928d7062fc3216e2abc7331d2d44b4a9bbd337eecd89495a6d8e504c4f236
+    kgssapi.ko  size=99824 \
+                sha256digest=224dcafbdad23e6b371e0cee4b7d51b939ab77508f789272fd2e05ebae0fe27b
+    kgssapi_krb5.ko \
+                size=43240 \
+                sha256digest=6a864243d078c7727a86344fb95760d344b8ac27325b8b3807bdc1f3f33ba55f
+    kinst.ko    size=35872 \
+                sha256digest=4a2413bc1868b9f89daf32c7f122d3353cc28a03cb0808ab5c331b7b4801f0c9
+    krpc.ko     size=188296 \
+                sha256digest=07aceb50e012c2c224d9de0644dc9049fe3b91e974c0751eebf37041601d19cc
+    ksyms.ko    size=16616 \
+                sha256digest=1a0a4faccbf823c5fc35802c1f3424c1063881d744f47638ace61b7464d5d554
+    libalias.ko size=87928 \
+                sha256digest=fb0c08af6aad539ff6f5ac2bfb84a4fe30b7a573790dcd1bd7ac5b7475bbefc8
+    libiconv.ko size=39048 \
+                sha256digest=23f6177af2ac3bd6170d6ddd1f863261b2fdd7c2b82fa23185c9754951fe8586
+    libmchain.ko \
+                size=18968 \
+                sha256digest=ed7f3a59869198c9d920481b9df6c4948bad1b19a71fb41e9b909b5e65c0a9ef
+    lindebugfs.ko \
+                size=35160 \
+                sha256digest=03149ae798ba3dc7c4103e9e28c3a8a01a27e632580638396ac94170ac7b7250
+    linker.hints \
+                mode=0644 size=404448 \
+                sha256digest=f73791a20c52274da354ec96d29ed36a78c9dea552fe4767bbe336632d9e36f5
+    linprocfs.ko \
+                size=73144 \
+                sha256digest=71109ae4d9f837587cee3694870c019207f136f63b3a29c002fbd8c3d207ad17
+    linsysfs.ko size=39984 \
+                sha256digest=77bbfb4beccf9da9523bbefa4b3971398e507783dc0092666a93b93ce3efff2b
+    linux.ko    size=433936 \
+                sha256digest=797a34b09dd8b509ac147f36a8647b283c0ca0ba840e1e2f92163873ce6246ed
+    linux64.ko  size=402504 \
+                sha256digest=b9f32fe55a23c4d0955a404ada61e82be948042f78a3d9c611b5430677ed34cb
+    linux_common.ko \
+                size=135512 \
+                sha256digest=9b1a4f048c85ecb2b9b3e604097623e81d5b13b425d988a0a0e413e4e2886c47
+    linuxkpi.ko size=286248 \
+                sha256digest=83189903f601b7871ecef868322186b807f35185c060b2985201834ea6df990d
+    linuxkpi_hdmi.ko \
+                size=24976 \
+                sha256digest=5dcb918ba8a5033f1408d4d83207908a18ab2b3b3e130e0cd68f9095bdf7929d
+    linuxkpi_video.ko \
+                size=34024 \
+                sha256digest=779527675e2f1c85a0d11e26ce945cad9f95117911d9c2c0c97c0caf84551c36
+    linuxkpi_wlan.ko \
+                size=189096 \
+                sha256digest=dae455d6e5f35d5775901a717dbb7115f5b01b440da3617dff9fa43f8cf8db64
+    logo_saver.ko \
+                size=19608 \
+                sha256digest=260f1f3f12f8a3c6d2086c62fd5c3a6fc3e48b5a261c23ed93f20f8d423c09f0
+    lpbb.ko     size=17816 \
+                sha256digest=ed937e07ae1255ca2ea7ecbc73e4d493b999b9001dcbcd7bee2009984e5df508
+    lpt.ko      size=24800 \
+                sha256digest=7726524cc22989c814f3eb8c42d1a175a2c8338b64491c78fa931c8796b89c14
+    ltc430x.ko  size=15712 \
+                sha256digest=f531cce0d2503f9de21349384462322d2aa4c3cf2dd026c904b7a85902debb79
+    mac_biba.ko size=88640 \
+                sha256digest=3c899ed6f54b21f5b397ffa496a05da0864e505e75ae8081a46b2d60277827cf
+    mac_bsdextended.ko \
+                size=24656 \
+                sha256digest=9d255e6c792d466f16b717b0662b8fa5080cb0530e4bdabbde3a264566864aff
+    mac_ddb.ko  size=16296 \
+                sha256digest=e26fa110fa42cc33f88fabdd7feac925465bceb1ff1cc3abd508f3a802146958
+    mac_do.ko   size=36656 \
+                sha256digest=79d7fe9229d043815a9d6129cbe84710bf5044ee7e12e29f5be5bdd37831e6cb
+    mac_ifoff.ko \
+                size=17584 \
+                sha256digest=13836d2056ff9c289083b37da2724aea5585bed2581555952f65efedfde09f3a
+    mac_ipacl.ko \
+                size=20840 \
+                sha256digest=8046090a7f83caf8d8eb8d7b57d33ec1fe1128de178bb1011c4ab7611928e1f2
+    mac_lomac.ko \
+                size=74144 \
+                sha256digest=87dd31371011c07e69bc913f78c7f7a669e317c35c8d484c94417e16725dbe19
+    mac_mls.ko  size=65472 \
+                sha256digest=e8027cf078251513bd3fe94415aa89b744ce678aeb0977ecf174bfe186685a4a
+    mac_none.ko size=7744 \
+                sha256digest=b76c7b4270e80979afb157b67f277be1bff31a7e0fc43c828c853fa874e21108
+    mac_ntpd.ko size=15656 \
+                sha256digest=c5b007de6decb65d95b5c63f8b13dcfe6d7435ecb492b48d3034618af2131d65
+    mac_partition.ko \
+                size=18712 \
+                sha256digest=b0d29e23c7496b623ae42726ebd0299d219ca76f721734e02ed16a93e744f1aa
+    mac_pimd.ko size=15736 \
+                sha256digest=407c084cfa8f08461e42571b5e844da37bec598501003e4dda6b4b5e0daed42c
+    mac_portacl.ko \
+                size=21848 \
+                sha256digest=c4a8a6b45016622010ae177fcb98afe2d85ae4709e6ba7f001faa7735bb75b0b
+    mac_priority.ko \
+                size=16840 \
+                sha256digest=01948993715d2a95288bc9672ff7e33d1ec5389e65953fe671a48a40150887c2
+    mac_seeotheruids.ko \
+                size=18992 \
+                sha256digest=c0bdd062c95d452ae41103ca22d09e06061243afbd88da19253d40ab90a24fd6
+    mac_stub.ko size=31016 \
+                sha256digest=029105c3a3232620cef5cbaf02722b90fa087619fbe6f23791fbf16bbd5318ad
+    mac_test.ko size=187536 \
+                sha256digest=b59e96ab25b6117adc24dedc0556bfdc2623fbaa24ec7a6016a4f314ada752e5
+    max44009.ko size=13608 \
+                sha256digest=6c3b58aae89a4d4d27fd0eec949abbc2af68ac130341b54baa4b44729c52d9d8
+    mdio.ko     size=13944 \
+                sha256digest=cfd2f9a66e627ea09f49eba85737fd7d84098f02c132139d602ee3ac8d924d26
+    mem.ko      size=33992 \
+                sha256digest=097a770afbe172412aea04c64a6627732c14c2e758cdbe09816b7e9157ba1d38
+    mfi.ko      size=110936 \
+                sha256digest=f0ed5c066ffc886b9ce8856e96d836bf8896f2e31b2ad234b8ec894e677872f5
+    mfi_linux.ko \
+                size=13392 \
+                sha256digest=4b8f8c7cea2a422d062d3705cfdd8ebb5c3bf6f2aa40dec8a5deb94023d16827
+    mfip.ko     size=16976 \
+                sha256digest=f45dc62fa0ba427c477a98f47801815990a271a685754443de85d5af2e10387e
+    miibus.ko   size=238096 \
+                sha256digest=335eceac9694b791f8fd73fc687db4e57fc3030f51bc16f3775893da37e7e6f9
+    mlx.ko      size=66728 \
+                sha256digest=734a244858f9e120b125e38e0292302026fada475c00b1bbe647c975a8e3418e
+    mlx4.ko     size=397608 \
+                sha256digest=cb1b28e8455ac85c0bf7ce006102977c885e622b0a08e23abebd303e2b047ec6
+    mlx4en.ko   size=153304 \
+                sha256digest=fa47474e1b3803ec9519755ea7770144da7dfcd4ff17077c47bcfd36a2d41370
+    mlx5.ko     size=421920 \
+                sha256digest=730b2cf0b9247b094216fdbe7ee610b20940f593ee76bb7fc029d9e05bdcbe14
+    mlx5en.ko   size=260824 \
+                sha256digest=db08744a9241d6691ab11e18e6538d9358c418b6dcb87786522bc8410f108f70
+    mlxfw.ko    size=19680 \
+                sha256digest=8982c3c524107daa4237011bc9b19ee0c63ce896237e5f2a7b260d30d637a63d
+    mmc.ko      size=65208 \
+                sha256digest=ea2807aaadd71e0b1e0cae011bdb621e7340312e0243cad724af969a5f1f08da
+    mmcsd.ko    size=41456 \
+                sha256digest=4427727219a4f576b686289c51be740b37d2a407f46392201271e3c94ae8e2d3
+    mpi3mr.ko   size=214528 \
+                sha256digest=24e1f7cc712d2dbb67c8a6a3e0a085759f5eeb1b73f7915a250d040575bb3a64
+    mpr.ko      size=269040 \
+                sha256digest=106edf22ffdc5fc271e9012d60c31ffe4e36a0293bd4dadb73985fa181d96c5c
+    mps.ko      size=250776 \
+                sha256digest=988759e468f59b867e7feca7580759b9e81d00f6c428308a56787ac5049f32f6
+    mpt.ko      size=203424 \
+                sha256digest=1af3cd6e14169bf40c64e6783e4e0d41ab4c21a4f47df2b936cfae5ceb101d31
+    mqueuefs.ko size=54840 \
+                sha256digest=05d21bfa866d8491371dd6da719f3c0f8582f39f7fa2a786c704602f084f1a03
+    mrsas.ko    size=140408 \
+                sha256digest=68ecd313ee8b1221f1a8269f004291df6e0ae6580084244e828b65ef3569e0da
+    mrsas_linux.ko \
+                size=13432 \
+                sha256digest=27f22d0a0fdf5560624dc87477357dee61025a198d43d4f05a03323b638a11d6
+    msdosfs.ko  size=91872 \
+                sha256digest=a1ee97589a1348ad5d75dbffd8ee05e2cc15a2bb388c7a423d087ad047813f09
+    msdosfs_iconv.ko \
+                size=12800 \
+                sha256digest=32f1c6c1d336ffc55bc3af8d7263f0916fd4c7884c5264a2b22250b74794f582
+    mvs.ko      size=61064 \
+                sha256digest=53b183912ef3f7bb4aec956d4df7d51cf4f0af8acccfa29908e5183513e07cb0
+    mw88W8363fw.ko \
+                size=109896 \
+                sha256digest=2bc5d4baf17d27498317323e2b43f73cb817f84941815ea573a23a23105dd277
+    mx25l.ko    size=21488 \
+                sha256digest=785fada240dcb98112928204d5c9d310143ac2539a08a05758b2b0777ba7e8c7
+    mxge_eth_z8e.ko \
+                size=132808 \
+                sha256digest=d5cba5fbe3f878eb73b0717778f11f71a4b7a4eacb59378f0eb44fa5f185e07c
+    mxge_ethp_z8e.ko \
+                size=133512 \
+                sha256digest=672cf865f21c54ccbc7a92d851c0820a27a375a743dd7cb795532930eadb388a
+    mxge_rss_eth_z8e.ko \
+                size=164160 \
+                sha256digest=96999230273a3a653981c3db6b284945f647554065b23c4a39d0f79de6b4feb1
+    mxge_rss_ethp_z8e.ko \
+                size=165096 \
+                sha256digest=ad65b34e0ca1fd7cee07bcd4568c5660ee76b832b4de0de82ce95d876388b696
+    nctgpio.ko  size=26280 \
+                sha256digest=9baaf203d63a2676120712960311e46810bba2fc0a2b14df8e24763da0a81d87
+    ncthwm.ko   size=15240 \
+                sha256digest=60a26775b4a0447cef546784742744617c7d6480dd8ab3d4fb88b67dcddb32ad
+    netgraph.ko size=95096 \
+                sha256digest=467c43c3fbd7996ff18813e63638ed99aa3ec186e60d07d282d762de1ea2d8b9
+    netlink.ko  size=169688 \
+                sha256digest=b903f7cdbe70f390b7006b5f79561dcd3521aa3810ab94e221d2e5f04dad1569
+    nfscl.ko    size=529768 \
+                sha256digest=6b4964f011d9d9d3adcae644efd35fc921f1d25b68b4eb8c2ae93e270ded2900
+    nfscommon.ko \
+                size=181488 \
+                sha256digest=f777ab0de5340e3cf3c7992cea696bee2beaa06a83edaa123ac5819e7d58b767
+    nfsd.ko     size=485896 \
+                sha256digest=c91a4ffc8d525650806f866fa4c2623770ddec5007d9b687e613d66f2c70da4e
+    nfslockd.ko size=103104 \
+                sha256digest=cce571c48f7722e2fa04bb6b13bf10c9c8426f1a18e7885a973cc1bc6ea983e5
+    nfsmb.ko    size=25488 \
+                sha256digest=91593c03b5f7545e598e056393bc9163c1cf873f80d78bcde1991bbc5747d582
+    nfssvc.ko   size=12488 \
+                sha256digest=849ba5f9dc92c2cdb81f4be412820ee4e5aff263af00784e3d27a5cc3fc7bb76
+    ng_UI.ko    size=13192 \
+                sha256digest=49d6ed3eb71fcdcb9f92bd4cd2a4599e7d3b20efd50810d8d4419148fe68eda5
+    ng_async.ko size=17408 \
+                sha256digest=d4c5965b0afd2d59255925b7d3563476372981dd180429692abd1ab1330a67a5
+    ng_bluetooth.ko \
+                size=18584 \
+                sha256digest=a42766ee5b3f76b0b782d33f745122ea3a45faf244e59ef3ba1dec7019662d48
+    ng_bpf.ko   size=21544 \
+                sha256digest=2ab9558d780dc59dc7932068767b000ad5016ee3b0d4b3240bc0d1938f99b952
+    ng_bridge.ko \
+                size=26784 \
+                sha256digest=276307b86b61d0d4b705412516f83581e25934172ca1fc308a68648c466e017a
+    ng_btsocket.ko \
+                size=241560 \
+                sha256digest=ba60ea0eb83c76a993912dc4740daa134970c18a06bac1d3d71fa635fa49bbcf
+    ng_car.ko   size=16832 \
+                sha256digest=101fd5ad43c50b27092e56547ad27cdc3090d443f1fbaa562aefc22eec66ac8b
+    ng_checksum.ko \
+                size=17032 \
+                sha256digest=0e037eb5c05ef4adf54dc6c424adcd18e7297e2aed6e615e38f256cee54cae4e
+    ng_cisco.ko size=16816 \
+                sha256digest=e7b3209b8197e7ab8c5a1a310a9e90f7fe0a446c26ca20747e38d9fc529a9af9
+    ng_deflate.ko \
+                size=17896 \
+                sha256digest=c99b63db89bc596f504b6dc4e02024e33859b5074433a9f3877dee6b385dd91d
+    ng_device.ko \
+                size=17392 \
+                sha256digest=a913c5655781b0db0691f749f9f29179dd5990ebc6ac4b9e9078687563e337fe
+    ng_echo.ko  size=12248 \
+                sha256digest=488ab8091b3db44c8e919b02725292dc7baa945f0640b3d877a53053e08df1df
+    ng_eiface.ko \
+                size=19928 \
+                sha256digest=b51ca637a53569cf750b38acc4fd2f76c6c2e21a1c542474a271ffa141b5d34d
+    ng_etf.ko   size=15520 \
+                sha256digest=48a44b478605b8da07c3b74817161950be2f83c82182622f2820f82fdb34c1e2
+    ng_ether.ko size=24968 \
+                sha256digest=c65d8415cb33a2f095a58ed30de0a22963fbe4921f146b05e5cab8646aead76c
+    ng_ether_echo.ko \
+                size=12440 \
+                sha256digest=5952f0b0b11c0b05205f3503193ad6a3f14a036a0f133f38996a5beba100c656
+    ng_frame_relay.ko \
+                size=13440 \
+                sha256digest=d69f1c074bc87d9a8096224dea78322fdeac819c2f7e2218288f552e66c6e198
+    ng_gif.ko   size=16352 \
+                sha256digest=21d7882c6c27263a60c22ecf615dfd6d5366c7d6278f3f6989e85eec3bd42f54
+    ng_gif_demux.ko \
+                size=15960 \
+                sha256digest=16edd012b3a9cb1389fa045763e5f0be7bee818fc730e344cd491337267b0963
+    ng_hci.ko   size=83544 \
+                sha256digest=13ba7d565e195ed78ea6fa5a7b00caec73cea136975c2e720e70dbc3dea9f8e3
+    ng_hole.ko  size=13408 \
+                sha256digest=a47b60348f9db5cf8fcc0c817835b0d68d56039831bdcbbed07848e4d23b70e6
+    ng_hub.ko   size=14008 \
+                sha256digest=d28a92773441a59849dd953156a64c83a2e9dd7427aac8fbe7909f15eddaede9
+    ng_iface.ko size=22216 \
+                sha256digest=38095d1cb1dc5c0ab77adcae00d089176c21ee0350b34421869dc0175588fc5a
+    ng_ip_input.ko \
+                size=12520 \
+                sha256digest=3c4305bd0b12049658fbb1a8e7a810e967c2bc5e67a7b05d8b0d17a0df8c1212
+    ng_ipfw.ko  size=14552 \
+                sha256digest=1fac48d204f9272fa1c776df695d21ca3deab8f16dac2b2dfad91c7135d5a214
+    ng_ksocket.ko \
+                size=29392 \
+                sha256digest=28334a19f50e1e164aa8cb5edab2b303f97c611ee749a91cc8df3ac0fcb8f093
+    ng_l2cap.ko size=99416 \
+                sha256digest=8686d90c61fb16d01d45ee9e82cbfde5876256c28026518c009d8a4647cd6f54
+    ng_l2tp.ko  size=36352 \
+                sha256digest=30763dde40c9fdb28cbfa615d298be3aaf33f6b56e6c6449c36099dcb7891d6e
+    ng_lmi.ko   size=21384 \
+                sha256digest=3d7bb96021ce8aa32e8a9bf213a6641c40a0d3451d7aeb4363c233a40d5197ba
+    ng_macfilter.ko \
+                size=22976 \
+                sha256digest=54f399a82a95cfd5adba724a32db5cd0f23189ef9a526a7ddd5730ffb7132f76
+    ng_mppc.ko  size=29600 \
+                sha256digest=fa328a96db650cb2c6270cca2720c61c5affd0951c7a765853ac694fc95ad38c
+    ng_nat.ko   size=20368 \
+                sha256digest=9ee8e6ea053c8bcb57882e7ed3b128c65857632c39200c261bc72793f4afe750
+    ng_netflow.ko \
+                size=43464 \
+                sha256digest=948af33230c05ac82e4ba7b1dd9c7f336b642a893b12faae505d13a348515ed0
+    ng_one2many.ko \
+                size=15560 \
+                sha256digest=8ee5fb3f56194c85c15365d52355f1383bbd7e49459e4d3b9249d268e3cf591d
+    ng_patch.ko size=17424 \
+                sha256digest=8d6b46d922b04e95f47a2211730f76b9dbdabb3a238f6721f0e80e223157c75c
+    ng_pipe.ko  size=24168 \
+                sha256digest=b1773d33193ca42e0e615be63d28e1d0f0816124bc746084b6524e73d7f88123
+    ng_ppp.ko   size=44032 \
+                sha256digest=c52a31ad78d877adcd9c2f93ab6a84f0a80a7cc87b882e797e8fc627b296b1c9
+    ng_pppoe.ko size=40096 \
+                sha256digest=0006aebd37930a10e47de1f3ac0140b7cf5ba7be1ce1769fee12411fe2e13a98
+    ng_pptpgre.ko \
+                size=30296 \
+                sha256digest=a503f5c2a93da7f5504c9af731aac309fcfaaa34959d802944b5cb9e921ec17b
+    ng_pred1.ko size=20936 \
+                sha256digest=63c45e0929994c72e80aae5b9ec794c68c9d0f03ebb403bd25486959439dbba8
+    ng_rfc1490.ko \
+                size=14800 \
+                sha256digest=48c928808a740c92385f77999d1ed2925ed2ba71b426dd32b54d96942ff0d3b1
+    ng_socket.ko \
+                size=30312 \
+                sha256digest=96015c2af6cc3e362bbbe5451c1ae242ea322eecee1eba5c5f2b24bef2edf7bf
+    ng_source.ko \
+                size=22680 \
+                sha256digest=83eb1b5b353aa741ac44eca68f5149f52b31d2cb38a6c896cdfdd5f7219560e2
+    ng_split.ko size=12896 \
+                sha256digest=3b2bda52dc17ec40504145e020c65fe35ad99663067dd354759cec06a59cb233
+    ng_tag.ko   size=17120 \
+                sha256digest=ead694bea1d53304041ab5c6c759524a9294f3d7e7df227e6ec9a45c4f584511
+    ng_tcpmss.ko \
+                size=14448 \
+                sha256digest=e0608d46826a6689a3cdb4410d03809daec7a6a3c25988c5b2c543f94ae31356
+    ng_tee.ko   size=14496 \
+                sha256digest=d2ccedd6d778c6c83111a01b61ebaddb129970ee442a6a1c7bd60b73887c6e3c
+    ng_tty.ko   size=16696 \
+                sha256digest=4ee49e92ea0989c1f75f573cc16e91649f3c5a3231f38f487c506a6b03febf49
+    ng_ubt.ko   size=49072 \
+                sha256digest=76f31a9856e4acafe6ca07f44ab09eea582bdb278d90b8d16a0ae76c0bd9e04a
+    ng_vjc.ko   size=22456 \
+                sha256digest=5bc49c6061119d88289fa4452af0520348a2c9c77e5ea623a7805226e13110ab
+    ng_vlan.ko  size=15944 \
+                sha256digest=91043b4ed047ee42aac1636f8d54a63a096976bc78a54cef567558389d121e2e
+    ng_vlan_rotate.ko \
+                size=16584 \
+                sha256digest=30019a960a5b32b333c1124014dea97d4c14320febfda8a19b1b72aa37e916b3
+    nlsysevent.ko \
+                size=16640 \
+                sha256digest=1a834c5ff348275bd35f33e57f2fda1263c3d27714c97abd1f2b06a02e490447
+    nmdm.ko     size=16160 \
+                sha256digest=b1bb5b70af2416486e55ded059528db85212a64b0bcf1188313b28a2ef6ad3eb
+    ntb.ko      size=28216 \
+                sha256digest=d3d9ce60251dd7da6aed803b123fc8f9eadfb1dac919d8f64c14a2e7f9bc6b00
+    ntb_hw_amd.ko \
+                size=39448 \
+                sha256digest=92cca6d0cc36ac898a0ee4f91f7f6bd4122d6147c903a7b2d1017d3c417df708
+    ntb_hw_intel.ko \
+                size=80600 \
+                sha256digest=14a80b59b765e6975fa5ede25da9e342cf486db8e8b408754e2e6bdff26c517d
+    ntb_hw_plx.ko \
+                size=29632 \
+                sha256digest=0bc09533a9ecc2659be8ee2a0d66099f94f16787c61c06876b0be78e20519b99
+    ntb_tool.ko size=34616 \
+                sha256digest=1371fe861e13e3b3de47aec7d53b78754df6ba323f95cd5814be3e19484843f2
+    ntb_transport.ko \
+                size=35944 \
+                sha256digest=23fc33cda14a5331bb3b787c76732f237bc58ef6c0858d4273ebc11dd9e93c96
+    nullfs.ko   size=40512 \
+                sha256digest=376b752ea55a2f62db74e7bcb50689a7072003cc836844913809d78e90b0a799
+    nvd.ko      size=26080 \
+                sha256digest=1d4f7411e6fc2dc22e2dd1b889c7a5776b4f046370c87ea03f45cf52a12884ae
+    nvdimm.ko   size=51800 \
+                sha256digest=483452c8860f6902a69fdca405dc2d025124d9ded9c00348f77a4085ea1e59f6
+    nvme.ko     size=127488 \
+                sha256digest=082cf27d53c7feaa28e54a0cdb7e160302449b5d7ae3523f812a4cd59d50905b
+    nvram.ko    size=13080 \
+                sha256digest=6fb70c67d56bff81a2680378b1246e982f269f1f388368f80d91ba8550794288
+    nxprtc.ko   size=17864 \
+                sha256digest=2865971c42751a604763d131bd3dadd3bc7b812fc4176eb3f0a330c002941842
+    ocs_fc.ko   size=982200 \
+                sha256digest=d5b78c084dca46796a80e421f78de65384da401a270e334c0285096fd782e5f0
+    ohci.ko     size=61640 \
+                sha256digest=bd51f623439c623ff75a03dd71b2a8460b9ec490ed931509bb2c7907b0d4e3f2
+    opensolaris.ko \
+                size=18728 \
+                sha256digest=db694d214c72a2dca1877ade379cf00502b74bc7b0118ac6fbd90484956e7498
+    ossl.ko     size=924304 \
+                sha256digest=c0647c134fd56e814706c2c0e8de2c47559c89f042381a61433a16d57aafe3a0
+    otusfw_init.ko \
+                size=96328 \
+                sha256digest=aa6f28c05dbc6c12533d55d1e76355957a55c09f51d0e91473fa9d63af39ecdf
+    otusfw_main.ko \
+                size=15872 \
+                sha256digest=b35f839fbb4aa57df196bd4ae330c4b5738394f52480f3bd49917dce1a9e4340
+    ow.ko       size=37656 \
+                sha256digest=6578e9a5ce1d2afea7f01f050803e1c3dea80fb3c7929ecc61f8a5ea38dcf966
+    ow_temp.ko  size=16816 \
+                sha256digest=b5d5aafaf472eb2ac5f2f9e310456eb39a57f1e0475d7675a0c32755d1003a3f
+    owc.ko      size=15832 \
+                sha256digest=589044498e2b3ffc8a16272879cc1e4b76846ae0ecaac0388029824ec44fab0d
+    p2sb.ko     size=22640 \
+                sha256digest=551ab9a00ccf63087c137c164db0794d2289e3add9efd7389b6e92f61c1312e5
+    p9fs.ko     size=90632 \
+                sha256digest=14be86a1dd55a70a6e3f4abe5af0c00ffed6da08982a21a786c7a69a4c94a99f
+    padlock.ko  size=20064 \
+                sha256digest=c573a9f6f0d4163a5188dda9a49c2ea3d2b323e6eb215ebd336d5037bbeb67ad
+    padlock_rng.ko \
+                size=12568 \
+                sha256digest=6a832dcb578f47827387888aca91915c095aea81b8cbc56809574afb3453d89d
+    pca954x.ko  size=16160 \
+                sha256digest=bf3912434f7405522d1966f56827142932d5ca2c1e731797914f5732a4573f1c
+    pcf.ko      size=14688 \
+                sha256digest=b544756dcd31ca36342f66c2b8a9d79bdd90f0fc232459e073fea403cbfcd816
+    pcf8574.ko  size=16944 \
+                sha256digest=8a73920ab0ef592c1542a03c0dacce127ee17c740c25efefc54567a921334ca7
+    pcf8591.ko  size=14040 \
+                sha256digest=6619ff46765b1165314147039a1d06852bc31d4bc7f5683fd3eb387e8733bc60
+    pchtherm.ko size=16296 \
+                sha256digest=05a21e718a42a1e58543f1c0d421f24b8558c22bd933624805907be4dfef40f5
+    pf.ko       size=594336 \
+                sha256digest=775daaa75fba5c7368b3b7a4c5fbe8dbdb7c4776876508827cd551152052ce57
+    pflog.ko    size=16976 \
+                sha256digest=f32bfd69c2e981003ec3776aabbc317cfe4df0137555a9801b3f679cc1612d31
+    pfsync.ko   size=74200 \
+                sha256digest=8c944d037ccbd52328913c1234e1b84f3fcdf97d27b022baec8c923dc2029cf0
+    plasma_saver.ko \
+                size=16112 \
+                sha256digest=953e2953aa852e02df67587882d8fd3001c6f24c1ddf8fc2c064faf41062ade7
+    plip.ko     size=29920 \
+                sha256digest=4bc48b34fc12f5344086251461646dd7313b0005f6698e4eeff22dfa03dc4b65
+    pmspcv.ko   size=3423912 \
+                sha256digest=b590b7078d104cb1b95224d87d8803d60a894724c8d0796df040a575a396694d
+    ppbus.ko    size=45296 \
+                sha256digest=548114777866772101e18ba4bc11573c55a61939cae3a5884888fe770a06476f
+    ppc.ko      size=36584 \
+                sha256digest=ebc69147b7a822aa8c33676424552faa70a721480d5be561807ac02b04a84316
+    ppi.ko      size=28536 \
+                sha256digest=b585461da7492d19198cc071702e76ce0031ec7d6032c6f09848d0172c456f90
+    pps.ko      size=18192 \
+                sha256digest=3b0b3f31ba8c956fd726a47868c5ae4f3818021d0d121b2d022944b98c3d1b1b
+    procfs.ko   size=28096 \
+                sha256digest=8763b8191d6299fc1ca2203603fffb1bdd13bd6091d413fe18bb1adfaf4d33f4
+    profile.ko  size=18984 \
+                sha256digest=355ce7de8b8118ce6cc0f5e19c6079dd3109014df288e0ca8b4f3b6c9c040553
+    proto.ko    size=29408 \
+                sha256digest=3a16b8cdda6bfea625f0f49ed73ffb9a7407bfc0c20e4c165cc956e949e2f61b
+    prototype.ko \
+                size=14424 \
+                sha256digest=9d608076de5f58238893f60985f3d979d3efb05371d9d593028c428e1dca2651
+    ps4dshock.ko \
+                size=30664 \
+                sha256digest=d7005cbefcf434acac162063b0e92e8cce5c0f0112eca19e3c2a57d1b69c52a0
+    pseudofs.ko size=47112 \
+                sha256digest=2c43bc68fabe7d75de6c4b371721cf5deab519fba401d12650b8009a0ab6e08c
+    pty.ko      size=13544 \
+                sha256digest=bc07b99c0d70c8132850d2579f3e77e631193808f8b9beef29c0f6fe9541e980
+    puc.ko      size=67312 \
+                sha256digest=fb1a382650037da478eb8dfd715d236b967c6989d8dfe1a81cccfbbc10c9d331
+    pvscsi.ko   size=37608 \
+                sha256digest=68f989f00007c2d49c4996aa0d10e6fe1035c8ed4f450cf797086cd38ac66a90
+    pwmbus.ko   size=17872 \
+                sha256digest=76cf06b77740cb274ca07784ff7b1c8ad03c62f6a9885dfa0a711c89a2b23693
+    pwmc.ko     size=14960 \
+                sha256digest=86df7f2b99fbb141829e959f65dcbb0989764d64de61e2aca16593da72425ea3
+    qat.ko      size=35792 \
+                sha256digest=70196db60ddfa6729c731a6be2d88970bed91b542d6e1cf6f5ac08a337a380ee
+    qat_200xx_fw.ko \
+                size=1195232 \
+                sha256digest=ad03051351b2fe5b56d25bfb6f9f95e3e190ae78010c3babe7c76a2be40063b7
+    qat_4xxx_fw.ko \
+                size=828128 \
+                sha256digest=b3cdb4321eca2e49d3f2691a5e3d5f30b16be975352ece80912df545a51f49a9
+    qat_api.ko  size=252760 \
+                sha256digest=9c558c28c8872c50c5da2291b4d0c851715bdad664c9159680405e5b60ac9f6e
+    qat_c2xxx.ko \
+                size=105560 \
+                sha256digest=530f8368d3ac5af751f135bee47470828c8e785f2b47789ae1bc713e49b7326b
+    qat_c2xxxfw.ko \
+                size=275184 \
+                sha256digest=3bc2984a7236829f356a54865312b938693bca67602562c4486ac0dcbec783f0
+    qat_c3xxx_fw.ko \
+                size=1195232 \
+                sha256digest=e55a1b570d776dd4fff6d5718bf526c3844e86a2a1e3fa05fc2bd87a31f4ada9
+    qat_c4xxx_fw.ko \
+                size=4917632 \
+                sha256digest=8ed8e274e9fcb4af2ccb63036e03620c69ed3fc8dffb13b35966a26de3b46fbc
+    qat_c62x_fw.ko \
+                size=1726016 \
+                sha256digest=d8c73eab3d5ab40cfa1d56f715c1118333d9ad3de42bce491639fe73294e5bb7
+    qat_common.ko \
+                size=337232 \
+                sha256digest=0ebe2c0be9c463743d998cde42944d81fd84779b22c1b0728c1d15ba41ab7e3e
+    qat_dh895xcc_fw.ko \
+                size=1454128 \
+                sha256digest=4e47fbaa997c7b195bd3479ebefef8543fd1b046a74270c9ee97f24e8250bb06
+    qat_hw.ko   size=169328 \
+                sha256digest=d51bc528c914b1b7706d1bed162906e3315f2de0547fc1beea613834cb4aa1a0
+    qlnxr.ko    size=261720 \
+                sha256digest=f73801e086964a0d756ea7d389681e363c0ef647178db5a089d1613227369362
+    rain_saver.ko \
+                size=13920 \
+                sha256digest=834befd349171e0a83cf994b8a237cb578f40a6de1afdfb392e55e154150ca68
+    random_OTHER.ko \
+                size=25384 \
+                sha256digest=2e6358d7b4721016da727e41912e4914506069e3c886171fbc8a948e4d06c3e0
+    random_fortuna.ko \
+                size=33488 \
+                sha256digest=4b91f66e23c7dae87f979b9bd23dc911fbde9babdf2f55b8d65deb48f80fd99b
+    rc4.ko      size=11352 \
+                sha256digest=2a851e77d862797857ac0c1c21e32405c076f3109c401feaa6060cc5371a98ae
+    rdrand_rng.ko \
+                size=14384 \
+                sha256digest=a5214cfd8f05b4a3f02a2b4065a7a8a504b1b9f6a120a6af085d4406f08835a0
+    rsu-rtl8712fw.ko \
+                size=134728 \
+                sha256digest=752a0fbaa9ceae3fecdb77b19f85d2998c168ec01f0e6da7c81c3ed967440475
+    rt2561fw.ko size=20504 \
+                sha256digest=7db954d10770a8f870b5dcb23f379c8252667d3a166d8c5d6b17e89bbb1ae10c
+    rt2561sfw.ko \
+                size=20520 \
+                sha256digest=b3c6a2d76c1d9a7d977344922ca50607467b886c532ef1ef32499013124dcf89
+    rt2661fw.ko size=20504 \
+                sha256digest=e5104e7ff89983ab71419afb7f117cf5368f10c8900f3469efb983ec22952aca
+    rt2860fw.ko size=20504 \
+                sha256digest=a0dcdb5f9d50e904117b743187685c48219d26eb6b1e2d62a5635b9262fe3062
+    rtc8583.ko  size=15064 \
+                sha256digest=267c5fe109b34c82cc2b0bf2cdee76889b35d0d936c018e26e090061d84b605c
+    rtsx.ko     size=101256 \
+                sha256digest=38f3fa0672864b38d356dc177bb29796d99439bc1dad6e78055cfe9926e7cad2
+    rtw8723d_fw.bin.ko \
+                size=41320 \
+                sha256digest=4ce4839da5686e7dd3d7854146b6131228a84d7ae64c2e93fe08d693d0902ed6
+    rtw8821c_fw.bin.ko \
+                size=151416 \
+                sha256digest=12b0681d081174482a16e09f3e99406fa7cec455efd2d1cc9c1f7454c4e21e6c
+    rtw8822b_fw.bin.ko \
+                size=163416 \
+                sha256digest=06d8234232ba7f654faeb18c43a84bbbcc83e05935b10521f4bb030530cded86
+    rtw8822c_fw.bin.ko \
+                size=212744 \
+                sha256digest=f723253e6059745d6c0eb7512b4fbbdcb843f0867b2fb409cd4d4afad810f99f
+    rtw8822c_wow_fw.bin.ko \
+                size=157720 \
+                sha256digest=1324145945dbe333ba8322c94b5a6c5691c74852e6973242b8d5ed6d77c33108
+    rtwn-rtl8188eefw.ko \
+                size=23664 \
+                sha256digest=59e341635ce128ce5a63e61231434a5029f601f8260b3e3ac78479ccec061b8b
+    rtwn-rtl8188eufw.ko \
+                size=26352 \
+                sha256digest=e6a84e7fd3e7b1dffb98bf70131c77d5bbffc978a008af02fc4a60cf65f0249f
+    rtwn-rtl8192cfwE.ko \
+                size=27272 \
+                sha256digest=db7fe6b72737694d7259b44d870a0a7113f068ef46badeb14745b904dd13ee9e
+    rtwn-rtl8192cfwE_B.ko \
+                size=28824 \
+                sha256digest=009abf1f37a232dc03640f41f0856d61c61f74f64a2281c21b100e8aa21bd146
+    rtwn-rtl8192cfwT.ko \
+                size=28576 \
+                sha256digest=c59a35a387e3cea2b1fba4eeed639678929ab5104aa9d68e723db6eabc42db7d
+    rtwn-rtl8192cfwU.ko \
+                size=28576 \
+                sha256digest=82cae81c90943176637bfcdc975895b446ddaecc65a3418050a745480faa9814
+    rtwn-rtl8192eufw.ko \
+                size=44272 \
+                sha256digest=d4a5b83f9cd53a681debea26ed061ab1181bf9ed1e033ad868ef76b269a9c908
+    rtwn-rtl8812aufw.ko \
+                size=44512 \
+                sha256digest=20b043b7c47a5a8c5074c153bb233bef6b8c075959fc7ae56d55a6828bf3ac6b
+    rtwn-rtl8821aufw.ko \
+                size=40256 \
+                sha256digest=4b0902891dbce7766bb29e53259a570141bea3451381f7b3b365b204e1230494
+    rtwn.ko     size=157992 \
+                sha256digest=7c18a0a90ad4f8a1d4d06b5095791c5078de3bacc597fb10c5985860853dfeb2
+    runfw.ko    size=20456 \
+                sha256digest=f12a8867fc0b692110b1682a977ce28df92a84a8a8c3b292284e4914668d815b
+    s3.ko       size=16408 \
+                sha256digest=140c7dd2f857b6d396774fc9a747467d52c56c0be60ea4fe08b87d852f1be55d
+    s35390a.ko  size=15656 \
+                sha256digest=c6a8f8c97482916b216d707741ea3b073c1fc40d011c322b1b5c8dd419526f69
+    safe.ko     size=33064 \
+                sha256digest=c24797cfb6335fda30abe0315f69e43d1b5557a3b195445191db80cf8e3e801e
+    safexcel.ko size=44224 \
+                sha256digest=52b37cfd673284afb8607ad043f04cfa3da7d8cb692cc0a689cc7102b38683e1
+    sbp.ko      size=66160 \
+                sha256digest=ba50d94d19992e32a0d858ce4cff3c6c4a720f55a18dd21188fe25f12b531cec
+    sbp_targ.ko size=45304 \
+                sha256digest=ddc944fad16f1d87cb871bd432e77e0c20d2fc21bc3bd84a8304acd303e40bb6
+    scc.ko      size=22936 \
+                sha256digest=79b659b78c1da63265b617b26b45edc1af5552a87872d59adc02cb0beb52a9b4
+    sctp.ko     size=878056 \
+                sha256digest=65079ea7f8f6216344361b7e8b9ec8101b2b4127969065c11a62eaffe027b10a
+    sdhci.ko    size=61928 \
+                sha256digest=84d5906c1dd9560513c10fe4a88a31cf5b21bf2e9f65ffb448879c2c887bf6ee
+    sdhci_acpi.ko \
+                size=21368 \
+                sha256digest=3d195c75f95264ed70f85dce3aecedbe8cf0c59f3ffc90775cd0abd8294eb811
+    sdhci_pci.ko \
+                size=28032 \
+                sha256digest=29756380fb3a98dc751223057ca9a11f10fe58c1b4c3f50676be79ee17cabc93
+    sdio.ko     size=32824 \
+                sha256digest=2df2e2c53bb866d087fe467509e99295fc4d8c4c30df6bbf4b76261ac3ed8acd
+    sdt.ko      size=17400 \
+                sha256digest=682dd819de366892b704284c45b4a1bddbfcc14ffa0d654e96b445daa25f13ae
+    sem.ko      size=31912 \
+                sha256digest=e4625cffabc2135cfe698247adece5a51d7d1376db5c6b261dcb3e737682548f
+    send.ko     size=16920 \
+                sha256digest=8503405df3c0c2abfc1f1031a475e249f9cd6825972e0fa1572e2df54b5f80d4
+    sfxge.ko    size=1717312 \
+                sha256digest=1861b02051271e3c16ce17a299e56680f15f0bae6db47b3cf2e5eada61010d9f
+    sgx.ko      size=25784 \
+                sha256digest=25832f78405b8cdafb9602a99dd03e3c32c68e4995b1c10635df501e043c99a1
+    sgx_linux.ko \
+                size=13584 \
+                sha256digest=b45a3aec5c6ea8d7322abc713dd3117b1e88545c22bd60ff748ece4ef191ca2d
+    siba.ko     size=54000 \
+                sha256digest=9b5440ee37588b82471cffcf800a1e2dfa6843e967d2d8641f102de0f9cdb272
+    siba_bhndb.ko \
+                size=17272 \
+                sha256digest=fd00458481ff3e156387f59ee7f4a9806b7ad64a5a2cfeb765e140f4cd2f231e
+    siftr.ko    size=33064 \
+                sha256digest=b473337d5cf6a7529eae0df793c1ec874932592702a7e10c12539521a810f134
+    siis.ko     size=46920 \
+                sha256digest=cdc87466116b6f3064c716e0f138420bfdc04dbd7261cdf03a977e4b4b80a326
+    smartpqi.ko size=202952 \
+                sha256digest=3af3181f7142e4a3cb703dd082ee1bd4291fd1adb077e8c7180c1867da873b6b
+    smb.ko      size=17120 \
+                sha256digest=096d4f31423088a5db813e84d1e1351ce5432737ef272741356dc55aeb93a373
+    smbfs.ko    size=203280 \
+                sha256digest=7f9ee0ead35a54766be084df6c6a20421b2b80bd6e492837997505226b5fe0bc
+    smbios.ko   size=15728 \
+                sha256digest=730743c27d4089e543af4bdb1d51414650c9a8791981fa1213da337973fedc42
+    smbus.ko    size=16880 \
+                sha256digest=d29925f5826cd64979a46cb9b904619fa06bbfb351d5f6bde1e4cd1a48f70ec9
+    snake_saver.ko \
+                size=14928 \
+                sha256digest=7197eee81e4f8540eef255a08ab7433404dc84608baff5be354e8892b8be0d50
+    snd_als4000.ko \
+                size=26376 \
+                sha256digest=9bc2e7f26d01f91a0307d2597dc8020b3f89550b508684834179b05320cd272e
+    snd_atiixp.ko \
+                size=33320 \
+                sha256digest=8dfea0c6759ac61c3251114417f869bd52dd798187d523f60abbf96dff121e18
+    snd_cmi.ko  size=25216 \
+                sha256digest=5c8fc1586512a71767011815d62bb3892368278bedef2a92f50083a75ba33ab0
+    snd_cs4281.ko \
+                size=25072 \
+                sha256digest=1f0b1a7309252a0a00f82dec41fe16ee35f48a23f0e3e6b335e7c963f75859ea
+    snd_csa.ko  size=105112 \
+                sha256digest=8b7671166134b989d450dcbbfd118df643072950d0b1a7b4960244b52844bcf9
+    snd_driver.ko \
+                size=19104 \
+                sha256digest=35d5e94c9eb432756d20a61c4811d97884953ae09921a44cfc07e483075bc458
+    snd_dummy.ko \
+                size=18080 \
+                sha256digest=3af12b6708f81e3d3fcedccbe00612871d4f7c2a6302644212ebcdfd8f804d78
+    snd_emu10k1.ko \
+                size=45704 \
+                sha256digest=c44a37b81858eafdad20da60476ca16c09a178694dc70698c6725de454168281
+    snd_emu10kx.ko \
+                size=157632 \
+                sha256digest=2626c715c5523db2c96cc59fb153f09b815ade57bc5f015158556367443dd775
+    snd_envy24.ko \
+                size=42392 \
+                sha256digest=a4083f7a1a2671b9234be7e966a34cc95b7fcc6ceb30bc38ffe38aa46cdbd6c0
+    snd_envy24ht.ko \
+                size=37376 \
+                sha256digest=84faef68e871575f77bd7dca6e355aa051372e0114109fe034f2b6f2edf22932
+    snd_es137x.ko \
+                size=55216 \
+                sha256digest=f4b0997c89418d35cad6c50ee27b68f1a931fd06ddc6687e28cd5db9526b5b28
+    snd_fm801.ko \
+                size=19800 \
+                sha256digest=476d42fc5a35001248622c208f8820c70a9b485cd264816f426c7d6e0ca46a71
+    snd_hda.ko  size=302896 \
+                sha256digest=2cac7c8ac1e00e44ab3b4acaadda9dc46ce78fd9a368399e13bcf2f1b9fa1ed5
+    snd_hdspe.ko \
+                size=43424 \
+                sha256digest=07f2999067180274aed258a631e79e8e26d643e5d288dc897f442f3161a2ee8f
+    snd_ich.ko  size=33160 \
+                sha256digest=29a4a7ee479586cef9266ef88cde880a695dcd1cab7fd329f225ab82686c698d
+    snd_maestro3.ko \
+                size=50616 \
+                sha256digest=adde1ea8aa8b2e3b2d2dd0698b60ad74cdefc68b7c31dd4d0d6916198c1355b0
+    snd_neomagic.ko \
+                size=75744 \
+                sha256digest=328a99a92d3b2af9ccf6fbbf43c09bd4d0a94d6b00aa58c46f902abba7e613c8
+    snd_solo.ko size=31632 \
+                sha256digest=da055b1cf002945c56374a30551c8068ff41728de81d91adc2ec5deeb2731a43
+    snd_spicds.ko \
+                size=14128 \
+                sha256digest=f2460654c6aae74e50a73deb8844cf6961abe56c4beaf032ec1c96046484c18e
+    snd_t4dwave.ko \
+                size=25104 \
+                sha256digest=3f0e88ad109a3f52a1ae99431faa8aefcc9d3012993cda6403fc19199588db62
+    snd_uaudio.ko \
+                size=113712 \
+                sha256digest=fb0980a76b4ef467e3f725a2ed42bcc5216ad1352d494691d5206c17256f9574
+    snd_via8233.ko \
+                size=41320 \
+                sha256digest=b68b9baf37a0e527bf623776103e8cc32c0a137a2496c8b19972ae7d1669b4c7
+    snd_via82c686.ko \
+                size=24920 \
+                sha256digest=f3b6dcc73d6b6476693d852fcc0e2776833803d5b9be78da3729003067bf72f0
+    snd_vibes.ko \
+                size=30688 \
+                sha256digest=01d2d145e7fdfd3efcbc98d8246bae0cd3044c6cf372bc5433a20dc3002830b8
+    snp.ko      size=16736 \
+                sha256digest=11c7115e0d8dc088f2896ef5bfcc73e807bd7627cdf22675ed710767e1f2ab1a
+    sound.ko    size=504688 \
+                sha256digest=23f35ffc91a2a036393ea3cc28aa12c7cca75172b87af4b09f5721507ccb00e7
+    speaker.ko  size=18928 \
+                sha256digest=add5bc8b64e83b4ca6ff3ca50792e2f1213456238d7b9e0c381cb8c75f21180c
+    spibus.ko   size=33248 \
+                sha256digest=1715af14a116b3279a8f6f4186ea9aaba6666f98622dd10e465481e72fa698ad
+    spigen.ko   size=16920 \
+                sha256digest=a08997df61237751df629213a34dd47a44fe1c02f81b248b03f87a42450c3c29
+    splash_bmp.ko \
+                size=15680 \
+                sha256digest=ce20d334a61fdf172eae9d6ae672500e78b610393e2720bde2e4bc9532ffb705
+    splash_pcx.ko \
+                size=14048 \
+                sha256digest=92fd7dce4f308f4ac224b6d77888c83a88dfe722949388965e40c999d3acfe37
+    splash_txt.ko \
+                size=12696 \
+                sha256digest=452aca1098e1c6605d464f9f101f7083ca2ef2a0c36c3af62518303367c897a2
+    star_saver.ko \
+                size=13072 \
+                sha256digest=f3c1aee21add426081484c6c931c8bc5d6f1d063bafb3b8be03b47d945a4ca8b
+    superio.ko  size=30008 \
+                sha256digest=e66d8a5ff18ca5d15bb87744dec0af08e9ba15518fb32b3ddc049b8d1789c325
+    sym.ko      size=92008 \
+                sha256digest=f6ffee79dbb37fc1e9fad9f0c52cd3d93baca6bc3870586b9c148b0983e8b730
+    systrace.ko size=105360 \
+                sha256digest=29e44a16f8a997af42e6f63d9c64e4c5becab6548ee6c199170e7b3be587aeb3
+    systrace_freebsd32.ko \
+                size=105384 \
+                sha256digest=3f4736d35c190f84ae4bafa72bca3ecc8219a148ba03c8ad04bea4385c893746
+    systrace_linux.ko \
+                size=102176 \
+                sha256digest=9d1ce7a1da0a50f6ff3c3419fbee57da4a2f2037c742d74c9ce81586d223b83f
+    systrace_linux32.ko \
+                size=109272 \
+                sha256digest=df277daecf64133953b0f75800045b98cd4171148544ed67ae3da3c502c2c627
+    sysvmsg.ko  size=47512 \
+                sha256digest=d25b36fea332bfd27065f3b3a78cb62a4b98e1a11c8777c84b78241ccef830d3
+    sysvsem.ko  size=55016 \
+                sha256digest=fd1b8ac0c23326ecf8c614e035c36243d786c978fd22dbea19e9c020e0f8685a
+    sysvshm.ko  size=47960 \
+                sha256digest=ff7a4394d7f36169e425fd213b89e8c1011da02873dca1f0fe867de89c11ac16
+    t4_tom.ko   size=162648 \
+                sha256digest=b2aa389132d0990f5d486ca68752114fe6e4b826aa64628328d7e3c4799412de
+    t4fw_cfg.ko size=609808 \
+                sha256digest=07f816775bb3a6d752fea58e902b838d799a68dc35b3bd88c6b4f1d5684f7cc3
+    t5fw_cfg.ko size=744872 \
+                sha256digest=d062eb76ea04221123b6dffca486fcae0a47449974d42d556082610fad112047
+    t6fw_cfg.ko size=796744 \
+                sha256digest=3f47c2f60a7f2c23a6eb33df19095687889e1abe7330b1a20c8d4cdd431d7d19
+    tarfs.ko    size=55920 \
+                sha256digest=324932a219eac99b5fc0ab0acd7c1cf7bf033fcbb8ea99a6ee9eb442cf7aec46
+    tcp_bbr.ko  size=226568 \
+                sha256digest=795a5f3f9b2ef7f0d84c10a6b87d3e9b7cf4f85646353ee5df2483a089a97204
+    tcp_rack.ko size=321928 \
+                sha256digest=818c6efc8fbd2933d26eaf17390e396dc6a1cd8f2037d892569336257d1b7fbf
+    tcphpts.ko  size=52408 \
+                sha256digest=d6f798ac0806d62148590af8bafef9b4589dc942076432fce96b9a6d9e57c5fa
+    tmpfs.ko    size=89728 \
+                sha256digest=03dc90345d62b754fef266b04d0f68646e76377e171fa521d07c38e67d76ddc2
+    toecore.ko  size=17856 \
+                sha256digest=b21b61321b9636ce1023ae5347690dc0bf970ecefd51d1d93151af2cd52587ba
+    tpm.ko      size=46168 \
+                sha256digest=3193bb1204d1eda4785bb2c21e9f601ea7c3ffd764ae9c80ad9c8f1d4eeac30b
+    tws.ko      size=65704 \
+                sha256digest=f8690f5fdbacf93b642a547a625abcc1b69aab4aab5476272c8684d0a36284c2
+    u3g.ko      size=41912 \
+                sha256digest=d2419688baaff5e54122122fb30c81eaff9dfa8c6d5657b50b77967ec9d3cbab
+    uacpi.ko    size=22960 \
+                sha256digest=1a23fab1c2e124d9fb5baaf77b25c8e1576bc133bf226134f2a16b58f60211f9
+    uark.ko     size=18928 \
+                sha256digest=b3d9c1e7cc70acd51d9342e93808309d920eaa980601b704df9c4177e765a0ee
+    uart.ko     size=130744 \
+                sha256digest=956a73cf01f3237321833d3f19b8fc2c057002e4b2e2ebbe5440a64a5575283e
+    ubsa.ko     size=21912 \
+                sha256digest=a9dd6e82abba10660c9b8a7666e8bf754dbcc2a84868c454d8a1af41092359ac
+    ubser.ko    size=19152 \
+                sha256digest=24428fb02a867de24473b63822136871692731dc61a227dc828f7dd450ae9abf
+    ubtbcmfw.ko size=16592 \
+                sha256digest=db54caf9db9eb8d216c12d1cdd2e3aac9c2f1ad0e5de4aa888e8b250621db21e
+    uchcom.ko   size=27656 \
+                sha256digest=4a07e874aad4a889676ff86d32165ef7ababcf30298dda02f77a47c1499ab16a
+    ucom.ko     size=41240 \
+                sha256digest=984fd5eee00f12bd6c4fb8aec078d2165f12923852cb2d2549aeead7496cbf48
+    ucycom.ko   size=18952 \
+                sha256digest=cfbadd1fce762f182c0540fc3aa2bdf16356a99d841caea16519f5bb2203e497
+    udbp.ko     size=22584 \
+                sha256digest=c86ba78f175b505b3dbd391f3f3b8b2400615a3db95443c5dd3c16d415354763
+    udf.ko      size=42984 \
+                sha256digest=1cdd44228ae5c6873e51c6031a7ac04ac39ce6ea3f3ce64902bb46f92da572ad
+    udf_iconv.ko \
+                size=12712 \
+                sha256digest=16327f6a4c0a8539dd764267942bed48c5bb106bdcb1f36c5b841c2815f4021c
+    udl.ko      size=36456 \
+                sha256digest=dd2df70187cd3277e3a2bd9972eef98630a0802ce6fa99f0be75dd339c81820c
+    uep.ko      size=18856 \
+                sha256digest=4d84afa94957f3af660c5370ff19ac19cc7cca6a9ecea495f7a3b5df98b6b6b8
+    uether.ko   size=25336 \
+                sha256digest=e3c7420422b9d9b4b16b46eb00e0e566e66dd3f56bbc35300cf611e68324985e
+    ufoma.ko    size=29552 \
+                sha256digest=238b02136abeaae3f4153778a5b83480482b318286fb2ed011c86835fbaba4ee
+    ufs.ko      size=687944 \
+                sha256digest=e107f85d5158ab3bc3b1479f4d8e6b1b8e3edcb0838a3e19b2fc773be486f24a
+    uftdi.ko    size=48904 \
+                sha256digest=bf2dd780b85e1e1664d35a71e177d3fb348b758f292712bc44ae3d7ee0d8229e
+    ugensa.ko   size=17744 \
+                sha256digest=39c90e5d79f426031e7e650b25466b6341e4b22834efc2a6de3b4157323f633d
+    ugold.ko    size=18888 \
+                sha256digest=7c48d0a55031b9c6c6b49a8708508de40c33b25a1ee69387acb85524838333e6
+    uhci.ko     size=63672 \
+                sha256digest=f33f4d0adb6fc25bf243b33ee0832fd634ac5195aed5a1a91d6a2574d1e33378
+    uhid.ko     size=27040 \
+                sha256digest=d5c18f4b7036e77c112513d0b95ec2e46e4381c5d767a75248ad268eca0871e8
+    uhid_snes.ko \
+                size=19072 \
+                sha256digest=688b0657ada5c424b02bb9ff86bde04e807fc326f6b0364185becffb35fcc891
+    uhso.ko     size=46680 \
+                sha256digest=f9a50da3472f5531975a7a330b320742d11484ae866475de959be81a3015f68a
+    uinput.ko   size=18120 \
+                sha256digest=20cd5a7d5053411a0e61cd00f64781914769fddf16676daf6871094abe42d2fd
+    uipaq.ko    size=32496 \
+                sha256digest=5980925116e94ba7165962d09f4f1db4448ca07bcccad8188b81be2436b6311e
+    ukbd.ko     size=66400 \
+                sha256digest=de41e8cbae94f7f9e01035dbee737b91f4268e6718831738ea38d4266b7f8cbd
+    uled.ko     size=15144 \
+                sha256digest=97059c327040ca463e98fef10f90596e7103f4ae8458d6a7b7624bf7f988234e
+    ulpt.ko     size=21984 \
+                sha256digest=7a79e50ada743ee91330c7df60a741aaca663eb3a985b1cfc3626a8b5ed1d5cc
+    umass.ko    size=66480 \
+                sha256digest=0eb8847eadbb142056d738ad49f5febf9af1999bc76c7d1a9a753aac3d273f18
+    umcs.ko     size=30472 \
+                sha256digest=2287afdfb5c5529cf618247f190563520e65f24c9c6b29c6f8138a8039bf51c2
+    umct.ko     size=19232 \
+                sha256digest=a6eacd7e71682f4378ec937e0e8cc70433091278f1962b8162a7a8fcc26648a7
+    umodem.ko   size=28232 \
+                sha256digest=435fd1ac86c52a2b1d4abf04bf3776b7a282a94863fe5c35f573123a3c928126
+    umoscom.ko  size=21392 \
+                sha256digest=4a7882db56d7f6afc9575aab8797d2065b1ea953c4adf1b371f094fd5f13fd61
+    ums.ko      size=34760 \
+                sha256digest=5c30f816c3c24e8118b574486339a69c1f1734392a60ab4742964c0bc3dcae31
+    unionfs.ko  size=85144 \
+                sha256digest=2f0e0fc01983ece6bdc869a19cdc2f46203d7318a50f24f236b3eea87ec7b144
+    uplcom.ko   size=29600 \
+                sha256digest=debd5a1af46651b1edba4ffdd4e466b97a56c999094d74ca9bfa53f6eb22e1d8
+    urio.ko     size=19168 \
+                sha256digest=bbcf2eacb62671a8b2bf31fe99f7ec5d6ecc5c3c3063ecfaec35559a059325d6
+    usb.ko      size=332656 \
+                sha256digest=6dc3056d376d6598bd864f9c4dc832d769d0eb4bdb3a14658a287946ea0e3939
+    usb_quirk.ko \
+                size=28112 \
+                sha256digest=e3b7f2ad6777b4b50cb700d373901cc0e96f4c3d1f01a4db62f04951aace0378
+    usb_template.ko \
+                size=84280 \
+                sha256digest=fe22b744a4be968e3cb2a0636602cd5ec3d27afdbc188142c38be7c7d6a7e56e
+    usbhid.ko   size=29264 \
+                sha256digest=90fa260f41fecbf6fa1974ca2e1f1fb8cdb32b8a9099c24719d6bff46e015e23
+    usfs.ko     size=28768 \
+                sha256digest=e9a798662a55da7238f59362bf2af8717dd6008a7fe12fbda46f29cb581b5615
+    usie.ko     size=43728 \
+                sha256digest=0fdc86a0a0def446a14cd1aaaf390ed505be7c9190ae3d13ccbc5013b8033c27
+    uslcom.ko   size=27064 \
+                sha256digest=f52c3a3f3d99c3265a2b1a7d501b6baaf2c2011a393c65ef00e1d86feb895893
+    uvisor.ko   size=20968 \
+                sha256digest=4f48cbba5ba8248d2e38d5ece3b65c32dc13f99586af1fea1afaca373a9623da
+    uvscom.ko   size=22016 \
+                sha256digest=ba12696f79ea15ae6226075cfa6bdae63143567ffc1bad2b1603602830ecc15f
+    vesa.ko     size=38152 \
+                sha256digest=381dd5a491f76771aa5fc11f060180be914f86194f3b95fb08d72df60280ff67
+    viapm.ko    size=33976 \
+                sha256digest=0a889c69c16203bc7c799e41c3d22677dbb8f9543799f02b30dd077cbdfba0f9
+    viawd.ko    size=14400 \
+                sha256digest=3e7f12e33a956b07d7db8e593d411331b0676fb3fd00b387f01a25bc60ebe672
+    videomode.ko \
+                size=32616 \
+                sha256digest=9b39fb9e3b2abafca75183bc0529f4f0c1639a99e6baecf090b7137af6e666df
+    virtio.ko   size=30448 \
+                sha256digest=7cd5f15d3795fbec8bed15520978f6ea8a09d808a0c5a11ce904d76613d8f91d
+    virtio_balloon.ko \
+                size=19536 \
+                sha256digest=9ac027f062c5fd764bfe1155d66af04a2889fbdef805cc38efbface0e1f530ea
+    virtio_blk.ko \
+                size=35480 \
+                sha256digest=e8c5722b2d1daf9459d3d6807063fe5fef82e0d2dfda8ae559ef82b47fe33c42
+    virtio_console.ko \
+                size=33960 \
+                sha256digest=6b6aade468eee73303369609ac5c9b164d81f20348f3d464815bb8eb94b941fe
+    virtio_p9fs.ko \
+                size=23808 \
+                sha256digest=50475574d32ba9efda1bef25f01115951d8758beeefbad59488f03b0d1839856
+    virtio_pci.ko \
+                size=56992 \
+                sha256digest=17b78e71a380cd3e95e9a8c7c8b85a644483123341beff7881523d792e46b419
+    virtio_random.ko \
+                size=18080 \
+                sha256digest=1740f1c5cde3ee5f06649292feecd60e98aeb60c66a970cd5848989d1b58a197
+    virtio_scsi.ko \
+                size=43944 \
+                sha256digest=537440c04329667a271e9361686152404d6f6b8f2477d39804490b2e45f4bbae
+    vkbd.ko     size=46152 \
+                sha256digest=89efff25113d266a5b5366bf3be68cd6633057b0c799d9de2e17e0ad9d191607
+    vmci.ko     size=60112 \
+                sha256digest=7afd6e94cd5d0104e4c9ec302b423b003aa42597647c49d6e4e0f76643cd606d
+    vmd.ko      size=30912 \
+                sha256digest=06356668762e34ef14bff3c5476984b9d8c048d75ccd42571458a693fd590163
+    vmm.ko      size=475528 \
+                sha256digest=9cca79464eeca908538bf44606c1965eaf6e9d703af9484f74284acfbe60b17f
+    vpd.ko      size=18112 \
+                sha256digest=e66810d76742a80099327f36c96149dceb11187c9a1972a244529dde026d2e00
+    warp_saver.ko \
+                size=14400 \
+                sha256digest=299f2a94df2698e52786accbfc4d512e330cc9127fa664463c25d34afe5d57c4
+    wbwd.ko     size=19624 \
+                sha256digest=5a6eae031d8d2647ea90acfa7100b64b6da97c0afbfab2ca6d102b976ddfcf83
+    wdatwd.ko   size=16680 \
+                sha256digest=18d262066d685073a5e2deb781eecde446c46b7cc0909ff5e4971fd051b9cbbe
+    wlan.ko     size=699048 \
+                sha256digest=aa25025fd385cb85bc462b228db300443b7c9947260ece30b6038573cea4b477
+    wlan_acl.ko size=16920 \
+                sha256digest=dfb60a41b78c1dd0828c75add57ede2c51fae112bb96155ec7d6fadea4de89d6
+    wlan_amrr.ko \
+                size=15824 \
+                sha256digest=0f0dcbd28d0b1f9e51a16956fd4952d571461750976f48aa135152def2ed060d
+    wlan_ccmp.ko \
+                size=36136 \
+                sha256digest=4f5a550c845c2f36f9394707913cc7ab55950b3178b6c375fabdf79b2c4ac74a
+    wlan_rssadapt.ko \
+                size=14936 \
+                sha256digest=b4f42f8faf4708340940f428030d2b1ad86073df7eec669d06dde1e6b7f876b0
+    wlan_tkip.ko \
+                size=20296 \
+                sha256digest=399458245b92d37d8f149edd3a744058aad0fe0e26684231a271ef1986663bb7
+    wlan_wep.ko size=14896 \
+                sha256digest=246fdeca9413442e0179f7a21791a02002dd78e1d45a14424670332678c32c15
+    wlan_xauth.ko \
+                size=12984 \
+                sha256digest=46f0bcd49981185543120050dee7e5590ea6d7f08a54abee45878c1772df663d
+    wmt.ko      size=27984 \
+                sha256digest=2a3dc96de16bb3fe8d8634cce0c8e072fb3f2b2339677e94f50ffd88777bfa94
+    wpifw.ko    size=162400 \
+                sha256digest=69e29d1c6fc0fc503fe8b26b58b5832d1648dd55d245b23b8373523967cf7398
+    wsp.ko      size=36856 \
+                sha256digest=a31288fb342db6324f079f6e5e9c7123afe6b7aedf8622e1971e5bcf401aa6bf
+    x86bios.ko  size=104368 \
+                sha256digest=1c736aefd8a16d0ce75849f7b97db27ac9176f54600ba8a7db47c51a0837dd18
+    xb360gp.ko  size=15736 \
+                sha256digest=4bdc794bccab62d274738613401be1e21bde17ef4f963c6243a9c587192690b2
+    xdr.ko      size=22776 \
+                sha256digest=ef4bd2f43bc00d8f4932989e32f00ec766a2f514e06316b615d7377b1df08796
+    xhci.ko     size=100208 \
+                sha256digest=fbbbdcc50dee7a56a35402659118057a9253afb39989c194a2500faa5f9951bb
+    xz.ko       size=23824 \
+                sha256digest=7d9343456800ca777f235967bccb542c48c5452560bae65e7f37dc7d8f1c794e
+    zfs.ko      size=5508776 \
+                sha256digest=45c514a987cdf828f0987414a6c5424ddcd03752636e939ccb681dd0e4183b9c
+    zlib.ko     size=84728 \
+                sha256digest=cffcafab32d0d665a1b1e3e6f3a54dccd679934d96d5888827a44f7c52fe89d8
+# ./boot/kernel
+..
+
+# ./boot
+..
+
+
+# ./usr
+/set type=file uid=0 gid=0 mode=0755
+usr             type=dir
+
+# ./usr/local
+local           type=dir
+
+# ./usr/local/opnsense
+opnsense        type=dir
+
+# ./usr/local/opnsense/version
+/set type=file uid=0 gid=0 mode=0644
+version         type=dir mode=0755
+    kernel      size=5 \
+                sha256digest=5fbc847fb4a78458df1508cda9096c660e1b233d2cba0f6a844431a2bca5a2af
+    kernel.arch size=6 \
+                sha256digest=d54d20eadbec9c9cc5ac6e0e371abc96d64a0d724d1cf45297fab6098026a69d
+    kernel.hash size=10 \
+                sha256digest=f70e8e9aac819d549d4b986f62911742bd9736b3fd6b999aae69e2bb77d298da
+    kernel.size size=10 \
+                sha256digest=4f012f35f0e7daf0b59a1a26407a3735cff0d7ff84497d06b30540fc2185e999
+# ./usr/local/opnsense/version
+..
+
+# ./usr/local/opnsense
+..
+
+# ./usr/local
+..
+
+# ./usr
+..
+
